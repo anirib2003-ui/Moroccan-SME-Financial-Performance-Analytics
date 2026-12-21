@@ -1,0 +1,451 @@
+entreprise_id,exercice,ordre_esg,tableau_esg,code_solde,libelle_solde,montant_mad
+SME001,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,8400000.00
+SME001,2023,2,TFR,ESG02,Production de l'exercice,0.00
+SME001,2023,3,TFR,ESG03,Consommation de l'exercice,2260000.00
+SME001,2023,4,TFR,ESG04,Valeur Ajoutée (VA),6140000.00
+SME001,2023,5,TFR,ESG05,EBE / IBE,3200000.00
+SME001,2023,6,TFR,ESG06,Résultat d'exploitation (RE),2600000.00
+SME001,2023,7,TFR,ESG07,Résultat financier (RF),-200000.00
+SME001,2023,8,TFR,ESG08,Résultat courant (RC),2400000.00
+SME001,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME001,2023,10,TFR,ESG10,Résultat avant impôts (RAI),2400000.00
+SME001,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),1827000.00
+SME001,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),2427000.00
+SME001,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2427000.00
+SME001,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME001,2023,15,CAF,CAF04,Autofinancement,2427000.00
+SME001,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,9060000.00
+SME001,2024,2,TFR,ESG02,Production de l'exercice,0.00
+SME001,2024,3,TFR,ESG03,Consommation de l'exercice,2339000.00
+SME001,2024,4,TFR,ESG04,Valeur Ajoutée (VA),6721000.00
+SME001,2024,5,TFR,ESG05,EBE / IBE,3550000.00
+SME001,2024,6,TFR,ESG06,Résultat d'exploitation (RE),2900000.00
+SME001,2024,7,TFR,ESG07,Résultat financier (RF),-150000.00
+SME001,2024,8,TFR,ESG08,Résultat courant (RC),2750000.00
+SME001,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME001,2024,10,TFR,ESG10,Résultat avant impôts (RAI),2750000.00
+SME001,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),2118750.00
+SME001,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),2768750.00
+SME001,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2768750.00
+SME001,2024,14,CAF,CAF03,Dividendes distribués (en t),600000.00
+SME001,2024,15,CAF,CAF04,Autofinancement,2168750.00
+SME001,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,9780000.00
+SME001,2025,2,TFR,ESG02,Production de l'exercice,0.00
+SME001,2025,3,TFR,ESG03,Consommation de l'exercice,2457000.00
+SME001,2025,4,TFR,ESG04,Valeur Ajoutée (VA),7323000.00
+SME001,2025,5,TFR,ESG05,EBE / IBE,3900000.00
+SME001,2025,6,TFR,ESG06,Résultat d'exploitation (RE),3200000.00
+SME001,2025,7,TFR,ESG07,Résultat financier (RF),-100000.00
+SME001,2025,8,TFR,ESG08,Résultat courant (RC),3100000.00
+SME001,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME001,2025,10,TFR,ESG10,Résultat avant impôts (RAI),3100000.00
+SME001,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),2429750.00
+SME001,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),3129750.00
+SME001,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),3129750.00
+SME001,2025,14,CAF,CAF03,Dividendes distribués (en t),800000.00
+SME001,2025,15,CAF,CAF04,Autofinancement,2329750.00
+SME002,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,9720000.00
+SME002,2023,2,TFR,ESG02,Production de l'exercice,0.00
+SME002,2023,3,TFR,ESG03,Consommation de l'exercice,2840000.00
+SME002,2023,4,TFR,ESG04,Valeur Ajoutée (VA),6880000.00
+SME002,2023,5,TFR,ESG05,EBE / IBE,3100000.00
+SME002,2023,6,TFR,ESG06,Résultat d'exploitation (RE),2400000.00
+SME002,2023,7,TFR,ESG07,Résultat financier (RF),-400000.00
+SME002,2023,8,TFR,ESG08,Résultat courant (RC),2000000.00
+SME002,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME002,2023,10,TFR,ESG10,Résultat avant impôts (RAI),2000000.00
+SME002,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),1540000.00
+SME002,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),2240000.00
+SME002,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2240000.00
+SME002,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME002,2023,15,CAF,CAF04,Autofinancement,2240000.00
+SME002,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,11745000.00
+SME002,2024,2,TFR,ESG02,Production de l'exercice,0.00
+SME002,2024,3,TFR,ESG03,Consommation de l'exercice,3577500.00
+SME002,2024,4,TFR,ESG04,Valeur Ajoutée (VA),8167500.00
+SME002,2024,5,TFR,ESG05,EBE / IBE,3600000.00
+SME002,2024,6,TFR,ESG06,Résultat d'exploitation (RE),2800000.00
+SME002,2024,7,TFR,ESG07,Résultat financier (RF),-450000.00
+SME002,2024,8,TFR,ESG08,Résultat courant (RC),2350000.00
+SME002,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME002,2024,10,TFR,ESG10,Résultat avant impôts (RAI),2350000.00
+SME002,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),1820750.00
+SME002,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),2620750.00
+SME002,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2620750.00
+SME002,2024,14,CAF,CAF03,Dividendes distribués (en t),500000.00
+SME002,2024,15,CAF,CAF04,Autofinancement,2120750.00
+SME002,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,13770000.00
+SME002,2025,2,TFR,ESG02,Production de l'exercice,0.00
+SME002,2025,3,TFR,ESG03,Consommation de l'exercice,4415000.00
+SME002,2025,4,TFR,ESG04,Valeur Ajoutée (VA),9355000.00
+SME002,2025,5,TFR,ESG05,EBE / IBE,4000000.00
+SME002,2025,6,TFR,ESG06,Résultat d'exploitation (RE),3100000.00
+SME002,2025,7,TFR,ESG07,Résultat financier (RF),-600000.00
+SME002,2025,8,TFR,ESG08,Résultat courant (RC),2500000.00
+SME002,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME002,2025,10,TFR,ESG10,Résultat avant impôts (RAI),2500000.00
+SME002,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),1966250.00
+SME002,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),2866250.00
+SME002,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2866250.00
+SME002,2025,14,CAF,CAF03,Dividendes distribués (en t),400000.00
+SME002,2025,15,CAF,CAF04,Autofinancement,2466250.00
+SME003,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,4500000.00
+SME003,2023,2,TFR,ESG02,Production de l'exercice,0.00
+SME003,2023,3,TFR,ESG03,Consommation de l'exercice,1030000.00
+SME003,2023,4,TFR,ESG04,Valeur Ajoutée (VA),3470000.00
+SME003,2023,5,TFR,ESG05,EBE / IBE,1400000.00
+SME003,2023,6,TFR,ESG06,Résultat d'exploitation (RE),1000000.00
+SME003,2023,7,TFR,ESG07,Résultat financier (RF),-250000.00
+SME003,2023,8,TFR,ESG08,Résultat courant (RC),750000.00
+SME003,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME003,2023,10,TFR,ESG10,Résultat avant impôts (RAI),750000.00
+SME003,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),622500.00
+SME003,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),1022500.00
+SME003,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),1022500.00
+SME003,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME003,2023,15,CAF,CAF04,Autofinancement,1022500.00
+SME003,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,4300000.00
+SME003,2024,2,TFR,ESG02,Production de l'exercice,0.00
+SME003,2024,3,TFR,ESG03,Consommation de l'exercice,1372000.00
+SME003,2024,4,TFR,ESG04,Valeur Ajoutée (VA),2928000.00
+SME003,2024,5,TFR,ESG05,EBE / IBE,950000.00
+SME003,2024,6,TFR,ESG06,Résultat d'exploitation (RE),550000.00
+SME003,2024,7,TFR,ESG07,Résultat financier (RF),-250000.00
+SME003,2024,8,TFR,ESG08,Résultat courant (RC),300000.00
+SME003,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME003,2024,10,TFR,ESG10,Résultat avant impôts (RAI),300000.00
+SME003,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),255000.00
+SME003,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),655000.00
+SME003,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),655000.00
+SME003,2024,14,CAF,CAF03,Dividendes distribués (en t),150000.00
+SME003,2024,15,CAF,CAF04,Autofinancement,505000.00
+SME003,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,4125000.00
+SME003,2025,2,TFR,ESG02,Production de l'exercice,0.00
+SME003,2025,3,TFR,ESG03,Consommation de l'exercice,1497500.00
+SME003,2025,4,TFR,ESG04,Valeur Ajoutée (VA),2627500.00
+SME003,2025,5,TFR,ESG05,EBE / IBE,730000.00
+SME003,2025,6,TFR,ESG06,Résultat d'exploitation (RE),350000.00
+SME003,2025,7,TFR,ESG07,Résultat financier (RF),-250000.00
+SME003,2025,8,TFR,ESG08,Résultat courant (RC),100000.00
+SME003,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME003,2025,10,TFR,ESG10,Résultat avant impôts (RAI),100000.00
+SME003,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),58750.00
+SME003,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),438750.00
+SME003,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),438750.00
+SME003,2025,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME003,2025,15,CAF,CAF04,Autofinancement,438750.00
+SME004,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,3920000.00
+SME004,2023,2,TFR,ESG02,Production de l'exercice,0.00
+SME004,2023,3,TFR,ESG03,Consommation de l'exercice,2090000.00
+SME004,2023,4,TFR,ESG04,Valeur Ajoutée (VA),1830000.00
+SME004,2023,5,TFR,ESG05,EBE / IBE,150000.00
+SME004,2023,6,TFR,ESG06,Résultat d'exploitation (RE),-200000.00
+SME004,2023,7,TFR,ESG07,Résultat financier (RF),-260000.00
+SME004,2023,8,TFR,ESG08,Résultat courant (RC),-460000.00
+SME004,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME004,2023,10,TFR,ESG10,Résultat avant impôts (RAI),-460000.00
+SME004,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),-495000.00
+SME004,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),-145000.00
+SME004,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),-145000.00
+SME004,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME004,2023,15,CAF,CAF04,Autofinancement,-145000.00
+SME004,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,4368000.00
+SME004,2024,2,TFR,ESG02,Production de l'exercice,0.00
+SME004,2024,3,TFR,ESG03,Consommation de l'exercice,1646000.00
+SME004,2024,4,TFR,ESG04,Valeur Ajoutée (VA),2722000.00
+SME004,2024,5,TFR,ESG05,EBE / IBE,850000.00
+SME004,2024,6,TFR,ESG06,Résultat d'exploitation (RE),500000.00
+SME004,2024,7,TFR,ESG07,Résultat financier (RF),-200000.00
+SME004,2024,8,TFR,ESG08,Résultat courant (RC),300000.00
+SME004,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME004,2024,10,TFR,ESG10,Résultat avant impôts (RAI),300000.00
+SME004,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),261000.00
+SME004,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),611000.00
+SME004,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),611000.00
+SME004,2024,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME004,2024,15,CAF,CAF04,Autofinancement,611000.00
+SME004,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,4984000.00
+SME004,2025,2,TFR,ESG02,Production de l'exercice,0.00
+SME004,2025,3,TFR,ESG03,Consommation de l'exercice,1188000.00
+SME004,2025,4,TFR,ESG04,Valeur Ajoutée (VA),3796000.00
+SME004,2025,5,TFR,ESG05,EBE / IBE,1660000.00
+SME004,2025,6,TFR,ESG06,Résultat d'exploitation (RE),1300000.00
+SME004,2025,7,TFR,ESG07,Résultat financier (RF),-150000.00
+SME004,2025,8,TFR,ESG08,Résultat courant (RC),1150000.00
+SME004,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME004,2025,10,TFR,ESG10,Résultat avant impôts (RAI),1150000.00
+SME004,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),959500.00
+SME004,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),1319500.00
+SME004,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),1319500.00
+SME004,2025,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME004,2025,15,CAF,CAF04,Autofinancement,1319500.00
+SME005,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME005,2023,2,TFR,ESG02,Production de l'exercice,42000000.00
+SME005,2023,3,TFR,ESG03,Consommation de l'exercice,26850000.00
+SME005,2023,4,TFR,ESG04,Valeur Ajoutée (VA),15150000.00
+SME005,2023,5,TFR,ESG05,EBE / IBE,7800000.00
+SME005,2023,6,TFR,ESG06,Résultat d'exploitation (RE),5000000.00
+SME005,2023,7,TFR,ESG07,Résultat financier (RF),-800000.00
+SME005,2023,8,TFR,ESG08,Résultat courant (RC),4200000.00
+SME005,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME005,2023,10,TFR,ESG10,Résultat avant impôts (RAI),4200000.00
+SME005,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),3238500.00
+SME005,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),6038500.00
+SME005,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),6038500.00
+SME005,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME005,2023,15,CAF,CAF04,Autofinancement,6038500.00
+SME005,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME005,2024,2,TFR,ESG02,Production de l'exercice,45700000.00
+SME005,2024,3,TFR,ESG03,Consommation de l'exercice,29237500.00
+SME005,2024,4,TFR,ESG04,Valeur Ajoutée (VA),16462500.00
+SME005,2024,5,TFR,ESG05,EBE / IBE,8500000.00
+SME005,2024,6,TFR,ESG06,Résultat d'exploitation (RE),5500000.00
+SME005,2024,7,TFR,ESG07,Résultat financier (RF),-750000.00
+SME005,2024,8,TFR,ESG08,Résultat courant (RC),4750000.00
+SME005,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME005,2024,10,TFR,ESG10,Résultat avant impôts (RAI),4750000.00
+SME005,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),3702500.00
+SME005,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),6702500.00
+SME005,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),6702500.00
+SME005,2024,14,CAF,CAF03,Dividendes distribués (en t),1200000.00
+SME005,2024,15,CAF,CAF04,Autofinancement,5502500.00
+SME005,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME005,2025,2,TFR,ESG02,Production de l'exercice,49120000.00
+SME005,2025,3,TFR,ESG03,Consommation de l'exercice,31245000.00
+SME005,2025,4,TFR,ESG04,Valeur Ajoutée (VA),17875000.00
+SME005,2025,5,TFR,ESG05,EBE / IBE,9300000.00
+SME005,2025,6,TFR,ESG06,Résultat d'exploitation (RE),6200000.00
+SME005,2025,7,TFR,ESG07,Résultat financier (RF),-700000.00
+SME005,2025,8,TFR,ESG08,Résultat courant (RC),5500000.00
+SME005,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME005,2025,10,TFR,ESG10,Résultat avant impôts (RAI),5500000.00
+SME005,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),4340000.00
+SME005,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),7440000.00
+SME005,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),7440000.00
+SME005,2025,14,CAF,CAF03,Dividendes distribués (en t),1500000.00
+SME005,2025,15,CAF,CAF04,Autofinancement,5940000.00
+SME006,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME006,2023,2,TFR,ESG02,Production de l'exercice,30000000.00
+SME006,2023,3,TFR,ESG03,Consommation de l'exercice,20450000.00
+SME006,2023,4,TFR,ESG04,Valeur Ajoutée (VA),9550000.00
+SME006,2023,5,TFR,ESG05,EBE / IBE,4600000.00
+SME006,2023,6,TFR,ESG06,Résultat d'exploitation (RE),2800000.00
+SME006,2023,7,TFR,ESG07,Résultat financier (RF),-500000.00
+SME006,2023,8,TFR,ESG08,Résultat courant (RC),2300000.00
+SME006,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME006,2023,10,TFR,ESG10,Résultat avant impôts (RAI),2300000.00
+SME006,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),1804000.00
+SME006,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),3604000.00
+SME006,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),3604000.00
+SME006,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME006,2023,15,CAF,CAF04,Autofinancement,3604000.00
+SME006,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME006,2024,2,TFR,ESG02,Production de l'exercice,33320000.00
+SME006,2024,3,TFR,ESG03,Consommation de l'exercice,22675000.00
+SME006,2024,4,TFR,ESG04,Valeur Ajoutée (VA),10645000.00
+SME006,2024,5,TFR,ESG05,EBE / IBE,5200000.00
+SME006,2024,6,TFR,ESG06,Résultat d'exploitation (RE),2600000.00
+SME006,2024,7,TFR,ESG07,Résultat financier (RF),-1100000.00
+SME006,2024,8,TFR,ESG08,Résultat courant (RC),1500000.00
+SME006,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME006,2024,10,TFR,ESG10,Résultat avant impôts (RAI),1500000.00
+SME006,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),1200000.00
+SME006,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),3800000.00
+SME006,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),3800000.00
+SME006,2024,14,CAF,CAF03,Dividendes distribués (en t),300000.00
+SME006,2024,15,CAF,CAF04,Autofinancement,3500000.00
+SME006,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME006,2025,2,TFR,ESG02,Production de l'exercice,38820000.00
+SME006,2025,3,TFR,ESG03,Consommation de l'exercice,25767500.00
+SME006,2025,4,TFR,ESG04,Valeur Ajoutée (VA),13052500.00
+SME006,2025,5,TFR,ESG05,EBE / IBE,6700000.00
+SME006,2025,6,TFR,ESG06,Résultat d'exploitation (RE),3800000.00
+SME006,2025,7,TFR,ESG07,Résultat financier (RF),-1200000.00
+SME006,2025,8,TFR,ESG08,Résultat courant (RC),2600000.00
+SME006,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME006,2025,10,TFR,ESG10,Résultat avant impôts (RAI),2600000.00
+SME006,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),2063500.00
+SME006,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),4963500.00
+SME006,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),4963500.00
+SME006,2025,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME006,2025,15,CAF,CAF04,Autofinancement,4963500.00
+SME007,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME007,2023,2,TFR,ESG02,Production de l'exercice,22000000.00
+SME007,2023,3,TFR,ESG03,Consommation de l'exercice,14750000.00
+SME007,2023,4,TFR,ESG04,Valeur Ajoutée (VA),7250000.00
+SME007,2023,5,TFR,ESG05,EBE / IBE,2300000.00
+SME007,2023,6,TFR,ESG06,Résultat d'exploitation (RE),1100000.00
+SME007,2023,7,TFR,ESG07,Résultat financier (RF),-350000.00
+SME007,2023,8,TFR,ESG08,Résultat courant (RC),750000.00
+SME007,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME007,2023,10,TFR,ESG10,Résultat avant impôts (RAI),750000.00
+SME007,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),622500.00
+SME007,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),1822500.00
+SME007,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),1822500.00
+SME007,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME007,2023,15,CAF,CAF04,Autofinancement,1822500.00
+SME007,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME007,2024,2,TFR,ESG02,Production de l'exercice,22480000.00
+SME007,2024,3,TFR,ESG03,Consommation de l'exercice,15590000.00
+SME007,2024,4,TFR,ESG04,Valeur Ajoutée (VA),6890000.00
+SME007,2024,5,TFR,ESG05,EBE / IBE,1850000.00
+SME007,2024,6,TFR,ESG06,Résultat d'exploitation (RE),650000.00
+SME007,2024,7,TFR,ESG07,Résultat financier (RF),-350000.00
+SME007,2024,8,TFR,ESG08,Résultat courant (RC),300000.00
+SME007,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME007,2024,10,TFR,ESG10,Résultat avant impôts (RAI),300000.00
+SME007,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),244000.00
+SME007,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),1444000.00
+SME007,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),1444000.00
+SME007,2024,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME007,2024,15,CAF,CAF04,Autofinancement,1444000.00
+SME007,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME007,2025,2,TFR,ESG02,Production de l'exercice,22840000.00
+SME007,2025,3,TFR,ESG03,Consommation de l'exercice,16160000.00
+SME007,2025,4,TFR,ESG04,Valeur Ajoutée (VA),6680000.00
+SME007,2025,5,TFR,ESG05,EBE / IBE,1550000.00
+SME007,2025,6,TFR,ESG06,Résultat d'exploitation (RE),400000.00
+SME007,2025,7,TFR,ESG07,Résultat financier (RF),-300000.00
+SME007,2025,8,TFR,ESG08,Résultat courant (RC),100000.00
+SME007,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME007,2025,10,TFR,ESG10,Résultat avant impôts (RAI),100000.00
+SME007,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),43000.00
+SME007,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),1193000.00
+SME007,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),1193000.00
+SME007,2025,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME007,2025,15,CAF,CAF04,Autofinancement,1193000.00
+SME008,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME008,2023,2,TFR,ESG02,Production de l'exercice,8500000.00
+SME008,2023,3,TFR,ESG03,Consommation de l'exercice,2302500.00
+SME008,2023,4,TFR,ESG04,Valeur Ajoutée (VA),6197500.00
+SME008,2023,5,TFR,ESG05,EBE / IBE,2500000.00
+SME008,2023,6,TFR,ESG06,Résultat d'exploitation (RE),2200000.00
+SME008,2023,7,TFR,ESG07,Résultat financier (RF),50000.00
+SME008,2023,8,TFR,ESG08,Résultat courant (RC),2250000.00
+SME008,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME008,2023,10,TFR,ESG10,Résultat avant impôts (RAI),2250000.00
+SME008,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),1719375.00
+SME008,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),2019375.00
+SME008,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2019375.00
+SME008,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME008,2023,15,CAF,CAF04,Autofinancement,2019375.00
+SME008,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME008,2024,2,TFR,ESG02,Production de l'exercice,10200000.00
+SME008,2024,3,TFR,ESG03,Consommation de l'exercice,2743000.00
+SME008,2024,4,TFR,ESG04,Valeur Ajoutée (VA),7457000.00
+SME008,2024,5,TFR,ESG05,EBE / IBE,3020000.00
+SME008,2024,6,TFR,ESG06,Résultat d'exploitation (RE),2700000.00
+SME008,2024,7,TFR,ESG07,Résultat financier (RF),100000.00
+SME008,2024,8,TFR,ESG08,Résultat courant (RC),2800000.00
+SME008,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME008,2024,10,TFR,ESG10,Résultat avant impôts (RAI),2800000.00
+SME008,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),2156000.00
+SME008,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),2476000.00
+SME008,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2476000.00
+SME008,2024,14,CAF,CAF03,Dividendes distribués (en t),800000.00
+SME008,2024,15,CAF,CAF04,Autofinancement,1676000.00
+SME008,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME008,2025,2,TFR,ESG02,Production de l'exercice,12400000.00
+SME008,2025,3,TFR,ESG03,Consommation de l'exercice,3246000.00
+SME008,2025,4,TFR,ESG04,Valeur Ajoutée (VA),9154000.00
+SME008,2025,5,TFR,ESG05,EBE / IBE,3760000.00
+SME008,2025,6,TFR,ESG06,Résultat d'exploitation (RE),3400000.00
+SME008,2025,7,TFR,ESG07,Résultat financier (RF),150000.00
+SME008,2025,8,TFR,ESG08,Résultat courant (RC),3550000.00
+SME008,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME008,2025,10,TFR,ESG10,Résultat avant impôts (RAI),3550000.00
+SME008,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),2777375.00
+SME008,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),3137375.00
+SME008,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),3137375.00
+SME008,2025,14,CAF,CAF03,Dividendes distribués (en t),1000000.00
+SME008,2025,15,CAF,CAF04,Autofinancement,2137375.00
+SME009,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME009,2023,2,TFR,ESG02,Production de l'exercice,15000000.00
+SME009,2023,3,TFR,ESG03,Consommation de l'exercice,4975000.00
+SME009,2023,4,TFR,ESG04,Valeur Ajoutée (VA),10025000.00
+SME009,2023,5,TFR,ESG05,EBE / IBE,2600000.00
+SME009,2023,6,TFR,ESG06,Résultat d'exploitation (RE),1800000.00
+SME009,2023,7,TFR,ESG07,Résultat financier (RF),-200000.00
+SME009,2023,8,TFR,ESG08,Résultat courant (RC),1600000.00
+SME009,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME009,2023,10,TFR,ESG10,Résultat avant impôts (RAI),1600000.00
+SME009,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),1253000.00
+SME009,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),2053000.00
+SME009,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2053000.00
+SME009,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME009,2023,15,CAF,CAF04,Autofinancement,2053000.00
+SME009,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME009,2024,2,TFR,ESG02,Production de l'exercice,17500000.00
+SME009,2024,3,TFR,ESG03,Consommation de l'exercice,5737500.00
+SME009,2024,4,TFR,ESG04,Valeur Ajoutée (VA),11762500.00
+SME009,2024,5,TFR,ESG05,EBE / IBE,3100000.00
+SME009,2024,6,TFR,ESG06,Résultat d'exploitation (RE),2200000.00
+SME009,2024,7,TFR,ESG07,Résultat financier (RF),-250000.00
+SME009,2024,8,TFR,ESG08,Résultat courant (RC),1950000.00
+SME009,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME009,2024,10,TFR,ESG10,Résultat avant impôts (RAI),1950000.00
+SME009,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),1522750.00
+SME009,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),2422750.00
+SME009,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2422750.00
+SME009,2024,14,CAF,CAF03,Dividendes distribués (en t),400000.00
+SME009,2024,15,CAF,CAF04,Autofinancement,2022750.00
+SME009,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME009,2025,2,TFR,ESG02,Production de l'exercice,19800000.00
+SME009,2025,3,TFR,ESG03,Consommation de l'exercice,6449000.00
+SME009,2025,4,TFR,ESG04,Valeur Ajoutée (VA),13351000.00
+SME009,2025,5,TFR,ESG05,EBE / IBE,3550000.00
+SME009,2025,6,TFR,ESG06,Résultat d'exploitation (RE),2600000.00
+SME009,2025,7,TFR,ESG07,Résultat financier (RF),-300000.00
+SME009,2025,8,TFR,ESG08,Résultat courant (RC),2300000.00
+SME009,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME009,2025,10,TFR,ESG10,Résultat avant impôts (RAI),2300000.00
+SME009,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),1811750.00
+SME009,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),2761750.00
+SME009,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),2761750.00
+SME009,2025,14,CAF,CAF03,Dividendes distribués (en t),400000.00
+SME009,2025,15,CAF,CAF04,Autofinancement,2361750.00
+SME010,2023,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME010,2023,2,TFR,ESG02,Production de l'exercice,5500000.00
+SME010,2023,3,TFR,ESG03,Consommation de l'exercice,1910000.00
+SME010,2023,4,TFR,ESG04,Valeur Ajoutée (VA),3590000.00
+SME010,2023,5,TFR,ESG05,EBE / IBE,950000.00
+SME010,2023,6,TFR,ESG06,Résultat d'exploitation (RE),700000.00
+SME010,2023,7,TFR,ESG07,Résultat financier (RF),-50000.00
+SME010,2023,8,TFR,ESG08,Résultat courant (RC),650000.00
+SME010,2023,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME010,2023,10,TFR,ESG10,Résultat avant impôts (RAI),650000.00
+SME010,2023,11,TFR,ESG11,Résultat net de l'exercice (RN),542500.00
+SME010,2023,12,CAF,CAF01,CAF — Méthode additive (CGNC),792500.00
+SME010,2023,13,CAF,CAF02,CAF — Méthode soustractive (Audit),792500.00
+SME010,2023,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME010,2023,15,CAF,CAF04,Autofinancement,792500.00
+SME010,2024,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME010,2024,2,TFR,ESG02,Production de l'exercice,4400000.00
+SME010,2024,3,TFR,ESG03,Consommation de l'exercice,2238000.00
+SME010,2024,4,TFR,ESG04,Valeur Ajoutée (VA),2162000.00
+SME010,2024,5,TFR,ESG05,EBE / IBE,50000.00
+SME010,2024,6,TFR,ESG06,Résultat d'exploitation (RE),-200000.00
+SME010,2024,7,TFR,ESG07,Résultat financier (RF),-60000.00
+SME010,2024,8,TFR,ESG08,Résultat courant (RC),-260000.00
+SME010,2024,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME010,2024,10,TFR,ESG10,Résultat avant impôts (RAI),-260000.00
+SME010,2024,11,TFR,ESG11,Résultat net de l'exercice (RN),-271000.00
+SME010,2024,12,CAF,CAF01,CAF — Méthode additive (CGNC),-21000.00
+SME010,2024,13,CAF,CAF02,CAF — Méthode soustractive (Audit),-21000.00
+SME010,2024,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME010,2024,15,CAF,CAF04,Autofinancement,-21000.00
+SME010,2025,1,TFR,ESG01,Marge brute sur ventes en l'état,0.00
+SME010,2025,2,TFR,ESG02,Production de l'exercice,6400000.00
+SME010,2025,3,TFR,ESG03,Consommation de l'exercice,1968000.00
+SME010,2025,4,TFR,ESG04,Valeur Ajoutée (VA),4432000.00
+SME010,2025,5,TFR,ESG05,EBE / IBE,1360000.00
+SME010,2025,6,TFR,ESG06,Résultat d'exploitation (RE),1100000.00
+SME010,2025,7,TFR,ESG07,Résultat financier (RF),-50000.00
+SME010,2025,8,TFR,ESG08,Résultat courant (RC),1050000.00
+SME010,2025,9,TFR,ESG09,Résultat non courant (RNC),0.00
+SME010,2025,10,TFR,ESG10,Résultat avant impôts (RAI),1050000.00
+SME010,2025,11,TFR,ESG11,Résultat net de l'exercice (RN),899500.00
+SME010,2025,12,CAF,CAF01,CAF — Méthode additive (CGNC),1159500.00
+SME010,2025,13,CAF,CAF02,CAF — Méthode soustractive (Audit),1159500.00
+SME010,2025,14,CAF,CAF03,Dividendes distribués (en t),0.00
+SME010,2025,15,CAF,CAF04,Autofinancement,1159500.00

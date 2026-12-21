@@ -1,0 +1,11 @@
+entreprise_id,raison_sociale,secteur,forme_juridique,ville,effectif,profil_scenario
+SME001,Atlas Distribution,Commerce,SARL,Casablanca,38,Benchmark sain
+SME002,Maghreb Trading,Commerce,SA,Tanger,52,Croissance tendue BFR
+SME003,Souss Market,Commerce,SARL,Fès,24,Surstockage et érosion de marge
+SME004,Rif Commerce,Commerce,SARL,Agadir,20,Redressement (Turnaround)
+SME005,Atlas Industrie,Industrie,SA,Agadir,85,Capitalistique rentable
+SME006,Maghreb Agro,Industrie,SARL,Casablanca,64,Expansion par dette
+SME007,Souss Manufacturing,Industrie,SA,Fès,110,Pression salariale et énergie
+SME008,Digital Solutions Maroc,Services,SARL,Rabat,28,Cash Cow digitale
+SME009,Conseil Plus Maroc,Services,SA,Tanger,46,Rentable mais BFR lourd
+SME010,Maroc Services Pro,Services,SARL,Marrakech,16,Profil volatil

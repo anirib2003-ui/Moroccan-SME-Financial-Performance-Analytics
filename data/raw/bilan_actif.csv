@@ -1,0 +1,541 @@
+entreprise_id,exercice,code_compte,libelle_compte,code_amort_prov,masse_cgnc,rubrique_bilan,montant_brut,amortissements,provisions,montant_net
+SME001,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,140000.00,40000.00,0.00,100000.00
+SME001,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,210000.00,60000.00,0.00,150000.00
+SME001,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,500000.00,0.00,0.00,500000.00
+SME001,2023,2321,Bâtiments,28321,M2,Immo. corporelles,2100000.00,600000.00,0.00,1500000.00
+SME001,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,840000.00,240000.00,0.00,600000.00
+SME001,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,2100000.00,600000.00,0.00,1500000.00
+SME001,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,560000.00,160000.00,0.00,400000.00
+SME001,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,250000.00,0.00,0.00,250000.00
+SME001,2023,3111,Marchandises,3911,M3,Stocks,3600000.00,0.00,0.00,3600000.00
+SME001,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME001,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME001,2023,3421,Clients (TTC),3942,M3,Créances AC,4200000.00,0.00,0.00,4200000.00
+SME001,2023,3455,État - TVA récupérable,,M3,Créances AC,566666.67,0.00,0.00,566666.67
+SME001,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME001,2023,3491,Charges constatées d'avance,,M3,Créances AC,112000.00,0.00,0.00,112000.00
+SME001,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME001,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1312585.96,0.00,0.00,1312585.96
+SME001,2023,5161,Caisses,,M5,Trésorerie-Actif,69083.47,0.00,0.00,69083.47
+SME001,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,140000.00,59500.00,0.00,80500.00
+SME001,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,210000.00,92500.00,0.00,117500.00
+SME001,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,500000.00,0.00,0.00,500000.00
+SME001,2024,2321,Bâtiments,28321,M2,Immo. corporelles,2300000.00,824250.00,0.00,1475750.00
+SME001,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,960000.00,329700.00,0.00,630300.00
+SME001,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,2460000.00,824250.00,0.00,1635750.00
+SME001,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,680000.00,219800.00,0.00,460200.00
+SME001,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,250000.00,0.00,0.00,250000.00
+SME001,2024,3111,Marchandises,3911,M3,Stocks,3800000.00,0.00,0.00,3800000.00
+SME001,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME001,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME001,2024,3421,Clients (TTC),3942,M3,Créances AC,4500000.00,0.00,0.00,4500000.00
+SME001,2024,3455,État - TVA récupérable,,M3,Créances AC,600000.00,0.00,0.00,600000.00
+SME001,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME001,2024,3491,Charges constatées d'avance,,M3,Créances AC,120800.00,0.00,0.00,120800.00
+SME001,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME001,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1817717.47,0.00,0.00,1817717.47
+SME001,2024,5161,Caisses,,M5,Trésorerie-Actif,95669.34,0.00,0.00,95669.34
+SME001,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,140000.00,80500.00,0.00,59500.00
+SME001,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,210000.00,121875.00,0.00,88125.00
+SME001,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,500000.00,0.00,0.00,500000.00
+SME001,2025,2321,Bâtiments,28321,M2,Immo. corporelles,2525000.00,1052399.47,0.00,1472600.53
+SME001,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,1095000.00,427143.75,0.00,667856.25
+SME001,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,2865000.00,1077135.32,0.00,1787864.68
+SME001,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,815000.00,290946.46,0.00,524053.54
+SME001,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,250000.00,0.00,0.00,250000.00
+SME001,2025,3111,Marchandises,3911,M3,Stocks,4000000.00,0.00,0.00,4000000.00
+SME001,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME001,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME001,2025,3421,Clients (TTC),3942,M3,Créances AC,4850000.00,0.00,0.00,4850000.00
+SME001,2025,3455,État - TVA récupérable,,M3,Créances AC,641666.67,0.00,0.00,641666.67
+SME001,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME001,2025,3491,Charges constatées d'avance,,M3,Créances AC,130400.00,0.00,0.00,130400.00
+SME001,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME001,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,2443445.14,0.00,0.00,2443445.14
+SME001,2025,5161,Caisses,,M5,Trésorerie-Actif,100000.00,0.00,0.00,100000.00
+SME002,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,173600.00,49600.00,0.00,124000.00
+SME002,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,260400.00,74400.00,0.00,186000.00
+SME002,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,620000.00,0.00,0.00,620000.00
+SME002,2023,2321,Bâtiments,28321,M2,Immo. corporelles,2604000.00,744000.00,0.00,1860000.00
+SME002,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,1041600.00,297600.00,0.00,744000.00
+SME002,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,2604000.00,744000.00,0.00,1860000.00
+SME002,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,694400.00,198400.00,0.00,496000.00
+SME002,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,310000.00,0.00,0.00,310000.00
+SME002,2023,3111,Marchandises,3911,M3,Stocks,5200000.00,0.00,0.00,5200000.00
+SME002,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME002,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME002,2023,3421,Clients (TTC),3942,M3,Créances AC,6500000.00,0.00,0.00,6500000.00
+SME002,2023,3455,État - TVA récupérable,,M3,Créances AC,800000.00,0.00,0.00,800000.00
+SME002,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME002,2023,3491,Charges constatées d'avance,,M3,Créances AC,144000.00,0.00,0.00,144000.00
+SME002,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME002,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,872772.91,0.00,0.00,872772.91
+SME002,2023,5161,Caisses,,M5,Trésorerie-Actif,45935.42,0.00,0.00,45935.42
+SME002,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,173600.00,73600.00,0.00,100000.00
+SME002,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,260400.00,114400.00,0.00,146000.00
+SME002,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,620000.00,0.00,0.00,620000.00
+SME002,2024,2321,Bâtiments,28321,M2,Immo. corporelles,2904000.00,1020000.00,0.00,1884000.00
+SME002,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,1221600.00,408000.00,0.00,813600.00
+SME002,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,3144000.00,1020000.00,0.00,2124000.00
+SME002,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,874400.00,272000.00,0.00,602400.00
+SME002,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,310000.00,0.00,0.00,310000.00
+SME002,2024,3111,Marchandises,3911,M3,Stocks,7000000.00,0.00,0.00,7000000.00
+SME002,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME002,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME002,2024,3421,Clients (TTC),3942,M3,Créances AC,9400000.00,0.00,0.00,9400000.00
+SME002,2024,3455,État - TVA récupérable,,M3,Créances AC,983333.33,0.00,0.00,983333.33
+SME002,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME002,2024,3491,Charges constatées d'avance,,M3,Créances AC,174000.00,0.00,0.00,174000.00
+SME002,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME002,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME002,2024,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME002,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,173600.00,100600.00,0.00,73000.00
+SME002,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,260400.00,150900.00,0.00,109500.00
+SME002,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,620000.00,0.00,0.00,620000.00
+SME002,2025,2321,Bâtiments,28321,M2,Immo. corporelles,3254000.00,1310554.20,0.00,1943445.80
+SME002,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,1431600.00,533475.00,0.00,898125.00
+SME002,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,3774000.00,1347567.48,0.00,2426432.52
+SME002,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1084400.00,364903.32,0.00,719496.68
+SME002,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,310000.00,0.00,0.00,310000.00
+SME002,2025,3111,Marchandises,3911,M3,Stocks,8900000.00,0.00,0.00,8900000.00
+SME002,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME002,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME002,2025,3421,Clients (TTC),3942,M3,Créances AC,13600000.00,0.00,0.00,13600000.00
+SME002,2025,3455,État - TVA récupérable,,M3,Créances AC,1183333.33,0.00,0.00,1183333.33
+SME002,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME002,2025,3491,Charges constatées d'avance,,M3,Créances AC,204000.00,0.00,0.00,204000.00
+SME002,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME002,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME002,2025,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME003,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,89600.00,25600.00,0.00,64000.00
+SME003,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,134400.00,38400.00,0.00,96000.00
+SME003,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,320000.00,0.00,0.00,320000.00
+SME003,2023,2321,Bâtiments,28321,M2,Immo. corporelles,1344000.00,384000.00,0.00,960000.00
+SME003,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,537600.00,153600.00,0.00,384000.00
+SME003,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,1344000.00,384000.00,0.00,960000.00
+SME003,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,358400.00,102400.00,0.00,256000.00
+SME003,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,160000.00,0.00,0.00,160000.00
+SME003,2023,3111,Marchandises,3911,M3,Stocks,3600000.00,0.00,0.00,3600000.00
+SME003,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME003,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME003,2023,3421,Clients (TTC),3942,M3,Créances AC,2700000.00,0.00,0.00,2700000.00
+SME003,2023,3455,État - TVA récupérable,,M3,Créances AC,433333.33,0.00,0.00,433333.33
+SME003,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME003,2023,3491,Charges constatées d'avance,,M3,Créances AC,72000.00,0.00,0.00,72000.00
+SME003,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME003,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,65530.21,0.00,0.00,65530.21
+SME003,2023,5161,Caisses,,M5,Trésorerie-Actif,3448.96,0.00,0.00,3448.96
+SME003,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,89600.00,37600.00,0.00,52000.00
+SME003,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,134400.00,58400.00,0.00,76000.00
+SME003,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,320000.00,0.00,0.00,320000.00
+SME003,2024,2321,Bâtiments,28321,M2,Immo. corporelles,1419000.00,522000.00,0.00,897000.00
+SME003,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,582600.00,208800.00,0.00,373800.00
+SME003,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,1479000.00,522000.00,0.00,957000.00
+SME003,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,403400.00,139200.00,0.00,264200.00
+SME003,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,160000.00,0.00,0.00,160000.00
+SME003,2024,3111,Marchandises,3911,M3,Stocks,4400000.00,0.00,0.00,4400000.00
+SME003,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME003,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME003,2024,3421,Clients (TTC),3942,M3,Créances AC,2600000.00,0.00,0.00,2600000.00
+SME003,2024,3455,État - TVA récupérable,,M3,Créances AC,416666.67,0.00,0.00,416666.67
+SME003,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,82500.00,0.00,0.00,82500.00
+SME003,2024,3491,Charges constatées d'avance,,M3,Créances AC,68800.00,0.00,0.00,68800.00
+SME003,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME003,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME003,2024,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME003,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,89600.00,49000.00,0.00,40600.00
+SME003,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,134400.00,77400.00,0.00,57000.00
+SME003,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,320000.00,0.00,0.00,320000.00
+SME003,2025,2321,Bâtiments,28321,M2,Immo. corporelles,1469000.00,647839.17,0.00,821160.83
+SME003,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,612600.00,261240.00,0.00,351360.00
+SME003,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,1569000.00,656256.50,0.00,912743.50
+SME003,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,433400.00,176264.33,0.00,257135.67
+SME003,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,160000.00,0.00,0.00,160000.00
+SME003,2025,3111,Marchandises,3911,M3,Stocks,5000000.00,0.00,0.00,5000000.00
+SME003,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME003,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME003,2025,3421,Clients (TTC),3942,M3,Créances AC,2550000.00,0.00,0.00,2550000.00
+SME003,2025,3455,État - TVA récupérable,,M3,Créances AC,400000.00,0.00,0.00,400000.00
+SME003,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,3750.00,0.00,0.00,3750.00
+SME003,2025,3491,Charges constatées d'avance,,M3,Créances AC,66000.00,0.00,0.00,66000.00
+SME003,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME003,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME003,2025,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME004,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,78400.00,22400.00,0.00,56000.00
+SME004,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,117600.00,33600.00,0.00,84000.00
+SME004,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,280000.00,0.00,0.00,280000.00
+SME004,2023,2321,Bâtiments,28321,M2,Immo. corporelles,1176000.00,336000.00,0.00,840000.00
+SME004,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,470400.00,134400.00,0.00,336000.00
+SME004,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,1176000.00,336000.00,0.00,840000.00
+SME004,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,313600.00,89600.00,0.00,224000.00
+SME004,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,140000.00,0.00,0.00,140000.00
+SME004,2023,3111,Marchandises,3911,M3,Stocks,2400000.00,0.00,0.00,2400000.00
+SME004,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME004,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME004,2023,3421,Clients (TTC),3942,M3,Créances AC,2400000.00,0.00,0.00,2400000.00
+SME004,2023,3455,État - TVA récupérable,,M3,Créances AC,433333.33,0.00,0.00,433333.33
+SME004,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME004,2023,3491,Charges constatées d'avance,,M3,Créances AC,56000.00,0.00,0.00,56000.00
+SME004,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME004,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME004,2023,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME004,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,78400.00,32900.00,0.00,45500.00
+SME004,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,117600.00,51100.00,0.00,66500.00
+SME004,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,280000.00,0.00,0.00,280000.00
+SME004,2024,2321,Bâtiments,28321,M2,Immo. corporelles,1238500.00,456750.00,0.00,781750.00
+SME004,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,507900.00,182700.00,0.00,325200.00
+SME004,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,1288500.00,456750.00,0.00,831750.00
+SME004,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,351100.00,121800.00,0.00,229300.00
+SME004,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,140000.00,0.00,0.00,140000.00
+SME004,2024,3111,Marchandises,3911,M3,Stocks,2300000.00,0.00,0.00,2300000.00
+SME004,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME004,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME004,2024,3421,Clients (TTC),3942,M3,Créances AC,2350000.00,0.00,0.00,2350000.00
+SME004,2024,3455,État - TVA récupérable,,M3,Créances AC,416666.67,0.00,0.00,416666.67
+SME004,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME004,2024,3491,Charges constatées d'avance,,M3,Créances AC,62400.00,0.00,0.00,62400.00
+SME004,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME004,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,157185.41,0.00,0.00,157185.41
+SME004,2024,5161,Caisses,,M5,Trésorerie-Actif,8272.92,0.00,0.00,8272.92
+SME004,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,78400.00,43700.00,0.00,34700.00
+SME004,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,117600.00,67725.00,0.00,49875.00
+SME004,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,280000.00,0.00,0.00,280000.00
+SME004,2025,2321,Bâtiments,28321,M2,Immo. corporelles,1338500.00,576671.82,0.00,761828.18
+SME004,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,567900.00,232586.25,0.00,335313.75
+SME004,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,1468500.00,584341.91,0.00,884158.09
+SME004,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,411100.00,156975.02,0.00,254124.98
+SME004,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,140000.00,0.00,0.00,140000.00
+SME004,2025,3111,Marchandises,3911,M3,Stocks,2350000.00,0.00,0.00,2350000.00
+SME004,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME004,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME004,2025,3421,Clients (TTC),3942,M3,Créances AC,2450000.00,0.00,0.00,2450000.00
+SME004,2025,3455,État - TVA récupérable,,M3,Créances AC,433333.33,0.00,0.00,433333.33
+SME004,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME004,2025,3491,Charges constatées d'avance,,M3,Créances AC,71200.00,0.00,0.00,71200.00
+SME004,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME004,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,794246.17,0.00,0.00,794246.17
+SME004,2025,5161,Caisses,,M5,Trésorerie-Actif,41802.43,0.00,0.00,41802.43
+SME005,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,308000.00,88000.00,0.00,220000.00
+SME005,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,616000.00,176000.00,0.00,440000.00
+SME005,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,2640000.00,0.00,0.00,2640000.00
+SME005,2023,2321,Bâtiments,28321,M2,Immo. corporelles,7084000.00,2024000.00,0.00,5060000.00
+SME005,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,13860000.00,3960000.00,0.00,9900000.00
+SME005,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,3080000.00,880000.00,0.00,2200000.00
+SME005,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1232000.00,352000.00,0.00,880000.00
+SME005,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,660000.00,0.00,0.00,660000.00
+SME005,2023,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME005,2023,3121,Matières premières,3912,M3,Stocks,3900000.00,0.00,0.00,3900000.00
+SME005,2023,3151,Produits finis,3915,M3,Stocks,2600000.00,0.00,0.00,2600000.00
+SME005,2023,3421,Clients (TTC),3942,M3,Créances AC,8200000.00,0.00,0.00,8200000.00
+SME005,2023,3455,État - TVA récupérable,,M3,Créances AC,1133333.33,0.00,0.00,1133333.33
+SME005,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME005,2023,3491,Charges constatées d'avance,,M3,Créances AC,168000.00,0.00,0.00,168000.00
+SME005,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME005,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1168310.00,0.00,0.00,1168310.00
+SME005,2023,5161,Caisses,,M5,Trésorerie-Actif,61490.00,0.00,0.00,61490.00
+SME005,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,308000.00,176000.00,0.00,132000.00
+SME005,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,616000.00,286000.00,0.00,330000.00
+SME005,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,2640000.00,0.00,0.00,2640000.00
+SME005,2024,2321,Bâtiments,28321,M2,Immo. corporelles,7724000.00,2809926.83,0.00,4914073.17
+SME005,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,15780000.00,5497682.92,0.00,10282317.08
+SME005,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,3464000.00,1221707.32,0.00,2242292.68
+SME005,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1488000.00,488682.93,0.00,999317.07
+SME005,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,660000.00,0.00,0.00,660000.00
+SME005,2024,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME005,2024,3121,Matières premières,3912,M3,Stocks,4200000.00,0.00,0.00,4200000.00
+SME005,2024,3151,Produits finis,3915,M3,Stocks,2800000.00,0.00,0.00,2800000.00
+SME005,2024,3421,Clients (TTC),3942,M3,Créances AC,8700000.00,0.00,0.00,8700000.00
+SME005,2024,3455,État - TVA récupérable,,M3,Créances AC,1200000.00,0.00,0.00,1200000.00
+SME005,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME005,2024,3491,Charges constatées d'avance,,M3,Créances AC,182000.00,0.00,0.00,182000.00
+SME005,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME005,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1959680.55,0.00,0.00,1959680.55
+SME005,2024,5161,Caisses,,M5,Trésorerie-Actif,100000.00,0.00,0.00,100000.00
+SME005,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,308000.00,228800.00,0.00,79200.00
+SME005,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,616000.00,368500.00,0.00,247500.00
+SME005,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,2640000.00,0.00,0.00,2640000.00
+SME005,2025,2321,Bâtiments,28321,M2,Immo. corporelles,8324000.00,3600075.04,0.00,4723924.96
+SME005,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,17580000.00,7151006.79,0.00,10428993.21
+SME005,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,3824000.00,1582252.12,0.00,2241747.88
+SME005,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1728000.00,649366.05,0.00,1078633.95
+SME005,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,660000.00,0.00,0.00,660000.00
+SME005,2025,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME005,2025,3121,Matières premières,3912,M3,Stocks,4380000.00,0.00,0.00,4380000.00
+SME005,2025,3151,Produits finis,3915,M3,Stocks,2920000.00,0.00,0.00,2920000.00
+SME005,2025,3421,Clients (TTC),3942,M3,Créances AC,9200000.00,0.00,0.00,9200000.00
+SME005,2025,3455,État - TVA récupérable,,M3,Créances AC,1266666.67,0.00,0.00,1266666.67
+SME005,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME005,2025,3491,Charges constatées d'avance,,M3,Créances AC,196000.00,0.00,0.00,196000.00
+SME005,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME005,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,2559861.11,0.00,0.00,2559861.11
+SME005,2025,5161,Caisses,,M5,Trésorerie-Actif,100000.00,0.00,0.00,100000.00
+SME006,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,196000.00,56000.00,0.00,140000.00
+SME006,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,392000.00,112000.00,0.00,280000.00
+SME006,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,1680000.00,0.00,0.00,1680000.00
+SME006,2023,2321,Bâtiments,28321,M2,Immo. corporelles,4508000.00,1288000.00,0.00,3220000.00
+SME006,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,8820000.00,2520000.00,0.00,6300000.00
+SME006,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,1960000.00,560000.00,0.00,1400000.00
+SME006,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,784000.00,224000.00,0.00,560000.00
+SME006,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,420000.00,0.00,0.00,420000.00
+SME006,2023,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME006,2023,3121,Matières premières,3912,M3,Stocks,2520000.00,0.00,0.00,2520000.00
+SME006,2023,3151,Produits finis,3915,M3,Stocks,1680000.00,0.00,0.00,1680000.00
+SME006,2023,3421,Clients (TTC),3942,M3,Créances AC,5800000.00,0.00,0.00,5800000.00
+SME006,2023,3455,État - TVA récupérable,,M3,Créances AC,800000.00,0.00,0.00,800000.00
+SME006,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME006,2023,3491,Charges constatées d'avance,,M3,Créances AC,120000.00,0.00,0.00,120000.00
+SME006,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME006,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,477010.84,0.00,0.00,477010.84
+SME006,2023,5161,Caisses,,M5,Trésorerie-Actif,25105.83,0.00,0.00,25105.83
+SME006,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,196000.00,112000.00,0.00,84000.00
+SME006,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,392000.00,182000.00,0.00,210000.00
+SME006,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,1680000.00,0.00,0.00,1680000.00
+SME006,2024,2321,Bâtiments,28321,M2,Immo. corporelles,6708000.00,1981926.83,0.00,4726073.17
+SME006,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,15420000.00,3877682.92,0.00,11542317.08
+SME006,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,3280000.00,861707.32,0.00,2418292.68
+SME006,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1664000.00,344682.93,0.00,1319317.07
+SME006,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,420000.00,0.00,0.00,420000.00
+SME006,2024,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME006,2024,3121,Matières premières,3912,M3,Stocks,3000000.00,0.00,0.00,3000000.00
+SME006,2024,3151,Produits finis,3915,M3,Stocks,2000000.00,0.00,0.00,2000000.00
+SME006,2024,3421,Clients (TTC),3942,M3,Créances AC,6500000.00,0.00,0.00,6500000.00
+SME006,2024,3455,État - TVA récupérable,,M3,Créances AC,1200000.00,0.00,0.00,1200000.00
+SME006,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,196000.00,0.00,0.00,196000.00
+SME006,2024,3491,Charges constatées d'avance,,M3,Créances AC,132000.00,0.00,0.00,132000.00
+SME006,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME006,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME006,2024,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME006,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,196000.00,145600.00,0.00,50400.00
+SME006,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,392000.00,234500.00,0.00,157500.00
+SME006,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,1680000.00,0.00,0.00,1680000.00
+SME006,2025,2321,Bâtiments,28321,M2,Immo. corporelles,7008000.00,2646662.27,0.00,4361337.73
+SME006,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,16320000.00,5501142.18,0.00,10818857.82
+SME006,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,3460000.00,1201846.97,0.00,2258153.03
+SME006,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1784000.00,530248.58,0.00,1253751.42
+SME006,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,420000.00,0.00,0.00,420000.00
+SME006,2025,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME006,2025,3121,Matières premières,3912,M3,Stocks,3480000.00,0.00,0.00,3480000.00
+SME006,2025,3151,Produits finis,3915,M3,Stocks,2320000.00,0.00,0.00,2320000.00
+SME006,2025,3421,Clients (TTC),3942,M3,Créances AC,7600000.00,0.00,0.00,7600000.00
+SME006,2025,3455,État - TVA récupérable,,M3,Créances AC,1000000.00,0.00,0.00,1000000.00
+SME006,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME006,2025,3491,Charges constatées d'avance,,M3,Créances AC,154000.00,0.00,0.00,154000.00
+SME006,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME006,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,609444.79,0.00,0.00,609444.79
+SME006,2025,5161,Caisses,,M5,Trésorerie-Actif,32076.04,0.00,0.00,32076.04
+SME007,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,140000.00,40000.00,0.00,100000.00
+SME007,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,280000.00,80000.00,0.00,200000.00
+SME007,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,1200000.00,0.00,0.00,1200000.00
+SME007,2023,2321,Bâtiments,28321,M2,Immo. corporelles,3220000.00,920000.00,0.00,2300000.00
+SME007,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,6300000.00,1800000.00,0.00,4500000.00
+SME007,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,1400000.00,400000.00,0.00,1000000.00
+SME007,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,560000.00,160000.00,0.00,400000.00
+SME007,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,300000.00,0.00,0.00,300000.00
+SME007,2023,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME007,2023,3121,Matières premières,3912,M3,Stocks,2280000.00,0.00,0.00,2280000.00
+SME007,2023,3151,Produits finis,3915,M3,Stocks,1520000.00,0.00,0.00,1520000.00
+SME007,2023,3421,Clients (TTC),3942,M3,Créances AC,4400000.00,0.00,0.00,4400000.00
+SME007,2023,3455,État - TVA récupérable,,M3,Créances AC,566666.67,0.00,0.00,566666.67
+SME007,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME007,2023,3491,Charges constatées d'avance,,M3,Créances AC,88000.00,0.00,0.00,88000.00
+SME007,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME007,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME007,2023,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME007,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,140000.00,76000.00,0.00,64000.00
+SME007,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,280000.00,130000.00,0.00,150000.00
+SME007,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,1200000.00,0.00,0.00,1200000.00
+SME007,2024,2321,Bâtiments,28321,M2,Immo. corporelles,3340000.00,1232463.41,0.00,2107536.59
+SME007,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,6660000.00,2411341.47,0.00,4248658.53
+SME007,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,1472000.00,535853.66,0.00,936146.34
+SME007,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,608000.00,214341.46,0.00,393658.54
+SME007,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,300000.00,0.00,0.00,300000.00
+SME007,2024,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME007,2024,3121,Matières premières,3912,M3,Stocks,2400000.00,0.00,0.00,2400000.00
+SME007,2024,3151,Produits finis,3915,M3,Stocks,1600000.00,0.00,0.00,1600000.00
+SME007,2024,3421,Clients (TTC),3942,M3,Créances AC,4500000.00,0.00,0.00,4500000.00
+SME007,2024,3455,État - TVA récupérable,,M3,Créances AC,566666.67,0.00,0.00,566666.67
+SME007,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,71500.00,0.00,0.00,71500.00
+SME007,2024,3491,Charges constatées d'avance,,M3,Créances AC,89600.00,0.00,0.00,89600.00
+SME007,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME007,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME007,2024,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME007,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,140000.00,101600.00,0.00,38400.00
+SME007,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,280000.00,167500.00,0.00,112500.00
+SME007,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,1200000.00,0.00,0.00,1200000.00
+SME007,2025,2321,Bâtiments,28321,M2,Immo. corporelles,3440000.00,1530496.39,0.00,1909503.61
+SME007,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,6960000.00,3012156.85,0.00,3947843.15
+SME007,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,1532000.00,668236.88,0.00,863763.12
+SME007,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,648000.00,270009.88,0.00,377990.12
+SME007,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,300000.00,0.00,0.00,300000.00
+SME007,2025,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME007,2025,3121,Matières premières,3912,M3,Stocks,2460000.00,0.00,0.00,2460000.00
+SME007,2025,3151,Produits finis,3915,M3,Stocks,1640000.00,0.00,0.00,1640000.00
+SME007,2025,3421,Clients (TTC),3942,M3,Créances AC,4650000.00,0.00,0.00,4650000.00
+SME007,2025,3455,État - TVA récupérable,,M3,Créances AC,558333.33,0.00,0.00,558333.33
+SME007,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME007,2025,3491,Charges constatées d'avance,,M3,Créances AC,91200.00,0.00,0.00,91200.00
+SME007,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME007,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME007,2025,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME008,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,50400.00,14400.00,0.00,36000.00
+SME008,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,235200.00,67200.00,0.00,168000.00
+SME008,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME008,2023,2321,Bâtiments,28321,M2,Immo. corporelles,302400.00,86400.00,0.00,216000.00
+SME008,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,84000.00,24000.00,0.00,60000.00
+SME008,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,168000.00,48000.00,0.00,120000.00
+SME008,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,672000.00,192000.00,0.00,480000.00
+SME008,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,120000.00,0.00,0.00,120000.00
+SME008,2023,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2023,3421,Clients (TTC),3942,M3,Créances AC,1800000.00,0.00,0.00,1800000.00
+SME008,2023,3455,État - TVA récupérable,,M3,Créances AC,83333.33,0.00,0.00,83333.33
+SME008,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME008,2023,3491,Charges constatées d'avance,,M3,Créances AC,34000.00,0.00,0.00,34000.00
+SME008,2023,3506,Bons de caisse et TVP,3950,M3,TVP,1000000.00,0.00,0.00,1000000.00
+SME008,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1498446.87,0.00,0.00,1498446.87
+SME008,2023,5161,Caisses,,M5,Trésorerie-Actif,78865.63,0.00,0.00,78865.63
+SME008,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,50400.00,24000.00,0.00,26400.00
+SME008,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,235200.00,83200.00,0.00,152000.00
+SME008,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME008,2024,2321,Bâtiments,28321,M2,Immo. corporelles,342400.00,158991.78,0.00,183408.22
+SME008,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,104000.00,44164.38,0.00,59835.62
+SME008,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,248000.00,88328.77,0.00,159671.23
+SME008,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,932000.00,353315.07,0.00,578684.93
+SME008,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,120000.00,0.00,0.00,120000.00
+SME008,2024,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2024,3421,Clients (TTC),3942,M3,Créances AC,2100000.00,0.00,0.00,2100000.00
+SME008,2024,3455,État - TVA récupérable,,M3,Créances AC,91666.67,0.00,0.00,91666.67
+SME008,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME008,2024,3491,Charges constatées d'avance,,M3,Créances AC,40800.00,0.00,0.00,40800.00
+SME008,2024,3506,Bons de caisse et TVP,3950,M3,TVP,1500000.00,0.00,0.00,1500000.00
+SME008,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1973133.33,0.00,0.00,1973133.33
+SME008,2024,5161,Caisses,,M5,Trésorerie-Actif,100000.00,0.00,0.00,100000.00
+SME008,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,50400.00,34560.00,0.00,15840.00
+SME008,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,235200.00,101200.00,0.00,134000.00
+SME008,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME008,2025,2321,Bâtiments,28321,M2,Immo. corporelles,392400.00,220920.08,0.00,171479.92
+SME008,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,129000.00,64368.05,0.00,64631.95
+SME008,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,348000.00,142242.21,0.00,205757.79
+SME008,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,1257000.00,548709.66,0.00,708290.34
+SME008,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,120000.00,0.00,0.00,120000.00
+SME008,2025,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME008,2025,3421,Clients (TTC),3942,M3,Créances AC,2500000.00,0.00,0.00,2500000.00
+SME008,2025,3455,État - TVA récupérable,,M3,Créances AC,108333.33,0.00,0.00,108333.33
+SME008,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME008,2025,3491,Charges constatées d'avance,,M3,Créances AC,49600.00,0.00,0.00,49600.00
+SME008,2025,3506,Bons de caisse et TVP,3950,M3,TVP,2000000.00,0.00,0.00,2000000.00
+SME008,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,2817516.67,0.00,0.00,2817516.67
+SME008,2025,5161,Caisses,,M5,Trésorerie-Actif,100000.00,0.00,0.00,100000.00
+SME009,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,201600.00,57600.00,0.00,144000.00
+SME009,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,940800.00,268800.00,0.00,672000.00
+SME009,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME009,2023,2321,Bâtiments,28321,M2,Immo. corporelles,1209600.00,345600.00,0.00,864000.00
+SME009,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,336000.00,96000.00,0.00,240000.00
+SME009,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,672000.00,192000.00,0.00,480000.00
+SME009,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,2688000.00,768000.00,0.00,1920000.00
+SME009,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,480000.00,0.00,0.00,480000.00
+SME009,2023,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2023,3421,Clients (TTC),3942,M3,Créances AC,5200000.00,0.00,0.00,5200000.00
+SME009,2023,3455,État - TVA récupérable,,M3,Créances AC,233333.33,0.00,0.00,233333.33
+SME009,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME009,2023,3491,Charges constatées d'avance,,M3,Créances AC,60000.00,0.00,0.00,60000.00
+SME009,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME009,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,811284.17,0.00,0.00,811284.17
+SME009,2023,5161,Caisses,,M5,Trésorerie-Actif,42699.17,0.00,0.00,42699.17
+SME009,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,201600.00,84600.00,0.00,117000.00
+SME009,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,940800.00,313800.00,0.00,627000.00
+SME009,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME009,2024,2321,Bâtiments,28321,M2,Immo. corporelles,1319600.00,549764.38,0.00,769835.62
+SME009,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,391000.00,152712.33,0.00,238287.67
+SME009,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,892000.00,305424.66,0.00,586575.34
+SME009,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,3403000.00,1221698.63,0.00,2181301.37
+SME009,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,480000.00,0.00,0.00,480000.00
+SME009,2024,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2024,3421,Clients (TTC),3942,M3,Créances AC,7800000.00,0.00,0.00,7800000.00
+SME009,2024,3455,État - TVA récupérable,,M3,Créances AC,266666.67,0.00,0.00,266666.67
+SME009,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME009,2024,3491,Charges constatées d'avance,,M3,Créances AC,70000.00,0.00,0.00,70000.00
+SME009,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME009,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME009,2024,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME009,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,201600.00,113100.00,0.00,88500.00
+SME009,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,940800.00,361300.00,0.00,579500.00
+SME009,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME009,2025,2321,Bâtiments,28321,M2,Immo. corporelles,1409600.00,727951.97,0.00,681648.03
+SME009,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,436000.00,207866.84,0.00,228133.16
+SME009,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,1072000.00,441194.48,0.00,630805.52
+SME009,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,3988000.00,1726586.71,0.00,2261413.29
+SME009,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,480000.00,0.00,0.00,480000.00
+SME009,2025,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME009,2025,3421,Clients (TTC),3942,M3,Créances AC,9800000.00,0.00,0.00,9800000.00
+SME009,2025,3455,État - TVA récupérable,,M3,Créances AC,300000.00,0.00,0.00,300000.00
+SME009,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME009,2025,3491,Charges constatées d'avance,,M3,Créances AC,79200.00,0.00,0.00,79200.00
+SME009,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME009,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,150000.00,0.00,0.00,150000.00
+SME009,2025,5161,Caisses,,M5,Trésorerie-Actif,30000.00,0.00,0.00,30000.00
+SME010,2023,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,46200.00,13200.00,0.00,33000.00
+SME010,2023,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,215600.00,61600.00,0.00,154000.00
+SME010,2023,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME010,2023,2321,Bâtiments,28321,M2,Immo. corporelles,277200.00,79200.00,0.00,198000.00
+SME010,2023,2332,Matériel et outillage,28332,M2,Immo. corporelles,77000.00,22000.00,0.00,55000.00
+SME010,2023,2340,Matériel de transport,2834,M2,Immo. corporelles,154000.00,44000.00,0.00,110000.00
+SME010,2023,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,616000.00,176000.00,0.00,440000.00
+SME010,2023,2486,Dépôts et cautionnements versés,,M2,Immo. financières,110000.00,0.00,0.00,110000.00
+SME010,2023,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2023,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2023,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2023,3421,Clients (TTC),3942,M3,Créances AC,1000000.00,0.00,0.00,1000000.00
+SME010,2023,3455,État - TVA récupérable,,M3,Créances AC,83333.33,0.00,0.00,83333.33
+SME010,2023,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME010,2023,3491,Charges constatées d'avance,,M3,Créances AC,22000.00,0.00,0.00,22000.00
+SME010,2023,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME010,2023,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,899999.67,0.00,0.00,899999.67
+SME010,2023,5161,Caisses,,M5,Trésorerie-Actif,47368.40,0.00,0.00,47368.40
+SME010,2024,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,46200.00,20700.00,0.00,25500.00
+SME010,2024,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,215600.00,74100.00,0.00,141500.00
+SME010,2024,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME010,2024,2321,Bâtiments,28321,M2,Immo. corporelles,292200.00,135912.33,0.00,156287.67
+SME010,2024,2332,Matériel et outillage,28332,M2,Immo. corporelles,84500.00,37753.42,0.00,46746.58
+SME010,2024,2340,Matériel de transport,2834,M2,Immo. corporelles,184000.00,75506.85,0.00,108493.15
+SME010,2024,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,713500.00,302027.40,0.00,411472.60
+SME010,2024,2486,Dépôts et cautionnements versés,,M2,Immo. financières,110000.00,0.00,0.00,110000.00
+SME010,2024,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2024,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2024,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2024,3421,Clients (TTC),3942,M3,Créances AC,900000.00,0.00,0.00,900000.00
+SME010,2024,3455,État - TVA récupérable,,M3,Créances AC,75000.00,0.00,0.00,75000.00
+SME010,2024,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,96500.00,0.00,0.00,96500.00
+SME010,2024,3491,Charges constatées d'avance,,M3,Créances AC,17600.00,0.00,0.00,17600.00
+SME010,2024,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME010,2024,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,476451.38,0.00,0.00,476451.38
+SME010,2024,5161,Caisses,,M5,Trésorerie-Actif,25076.39,0.00,0.00,25076.39
+SME010,2025,2111,Frais de constitution,2811,M2,Immo. en non-valeurs,46200.00,28500.00,0.00,17700.00
+SME010,2025,2220,"Brevets, marques, droits et valeurs similaires",2822,M2,Immo. incorporelles,215600.00,87100.00,0.00,128500.00
+SME010,2025,2313,Terrains bâtis,2930,M2,Immo. corporelles,0.00,0.00,0.00,0.00
+SME010,2025,2321,Bâtiments,28321,M2,Immo. corporelles,322200.00,187619.12,0.00,134580.88
+SME010,2025,2332,Matériel et outillage,28332,M2,Immo. corporelles,99500.00,53219.23,0.00,46280.77
+SME010,2025,2340,Matériel de transport,2834,M2,Immo. corporelles,244000.00,111401.13,0.00,132598.87
+SME010,2025,2355,Matériel informatique et de bureau,28355,M2,Immo. corporelles,908500.00,438160.52,0.00,470339.48
+SME010,2025,2486,Dépôts et cautionnements versés,,M2,Immo. financières,110000.00,0.00,0.00,110000.00
+SME010,2025,3111,Marchandises,3911,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2025,3121,Matières premières,3912,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2025,3151,Produits finis,3915,M3,Stocks,0.00,0.00,0.00,0.00
+SME010,2025,3421,Clients (TTC),3942,M3,Créances AC,1200000.00,0.00,0.00,1200000.00
+SME010,2025,3455,État - TVA récupérable,,M3,Créances AC,91666.67,0.00,0.00,91666.67
+SME010,2025,3453,Acomptes sur impôts sur les résultats (IS),,M3,Créances AC,0.00,0.00,0.00,0.00
+SME010,2025,3491,Charges constatées d'avance,,M3,Créances AC,25600.00,0.00,0.00,25600.00
+SME010,2025,3506,Bons de caisse et TVP,3950,M3,TVP,0.00,0.00,0.00,0.00
+SME010,2025,5141,Banques (soldes débiteurs),,M5,Trésorerie-Actif,1300127.78,0.00,0.00,1300127.78
+SME010,2025,5161,Caisses,,M5,Trésorerie-Actif,68427.78,0.00,0.00,68427.78

@@ -1,0 +1,51 @@
+{
+  "phase": "Phase 03 — Frozen Gold CSVs",
+  "generated_at_utc": "2026-12-18T20:05:30.621890+00:00",
+  "dq_tests": 42,
+  "val_tests": 280,
+  "total_fail": 0,
+  "files": [
+    {
+      "fichier": "dim_company.csv",
+      "lignes": 10,
+      "colonnes": 7,
+      "taille_octets": 807,
+      "sha256": "7c75ec2e2afc6e8aa6f63c8d2a4ba45e686af189d73ece4ddfb3c280163e3cae"
+    },
+    {
+      "fichier": "bilan_actif.csv",
+      "lignes": 540,
+      "colonnes": 11,
+      "taille_octets": 50525,
+      "sha256": "6604f07503bb852dd1e0815d1fe66eec68283d993de1ec87441cac35141108e4"
+    },
+    {
+      "fichier": "bilan_passif.csv",
+      "lignes": 540,
+      "colonnes": 7,
+      "taille_octets": 41319,
+      "sha256": "872d8a413b95e2b2c099c82ec814bb03f873583db663bde4eaa84588bfd9e1ab"
+    },
+    {
+      "fichier": "cpc.csv",
+      "lignes": 1320,
+      "colonnes": 9,
+      "taille_octets": 139198,
+      "sha256": "42303c26ca03fb5748bb682922ae494855dca80e312975bcc57df22dd85041f9"
+    },
+    {
+      "fichier": "esg.csv",
+      "lignes": 450,
+      "colonnes": 7,
+      "taille_octets": 28048,
+      "sha256": "1953205d563d44eb70553c2eff5796cbdcaaac5c240703662ab8ba7e58d3b2d8"
+    },
+    {
+      "fichier": "flux_capitaux_annexe.csv",
+      "lignes": 30,
+      "colonnes": 10,
+      "taille_octets": 2207,
+      "sha256": "a117b8f2bb8973b40135b172b3990c25b303c69d2027f8b039c79198b5013c7e"
+    }
+  ]
+}

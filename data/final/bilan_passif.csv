@@ -1,0 +1,541 @@
+entreprise_id,exercice,code_compte,libelle_compte,masse_cgnc,rubrique_bilan,montant_net
+SME001,2023,1111,Capital social,M1,Capitaux propres,4000000.00
+SME001,2023,1140,Réserve légale,M1,Capitaux propres,400000.00
+SME001,2023,1152,Réserves facultatives,M1,Capitaux propres,827450.00
+SME001,2023,1161,Report à nouveau,M1,Capitaux propres,445550.00
+SME001,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,1827000.00
+SME001,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME001,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,3000000.00
+SME001,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME001,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,3400000.00
+SME001,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,27708.33
+SME001,2023,4441,CNSS,M4,Passif circulant HT,36944.44
+SME001,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,81083.33
+SME001,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,114600.00
+SME001,2023,4455,État - TVA facturée,M4,Passif circulant HT,700000.00
+SME001,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME001,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME001,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME001,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME001,2024,1111,Capital social,M1,Capitaux propres,4000000.00
+SME001,2024,1140,Réserve légale,M1,Capitaux propres,400000.00
+SME001,2024,1152,Réserves facultatives,M1,Capitaux propres,827450.00
+SME001,2024,1161,Report à nouveau,M1,Capitaux propres,1672550.00
+SME001,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,2118750.00
+SME001,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME001,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2500000.00
+SME001,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME001,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,3600000.00
+SME001,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,29885.42
+SME001,2024,4441,CNSS,M4,Passif circulant HT,39847.22
+SME001,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,87454.17
+SME001,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,58250.00
+SME001,2024,4455,État - TVA facturée,M4,Passif circulant HT,750000.00
+SME001,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME001,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME001,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME001,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME001,2025,1111,Capital social,M1,Capitaux propres,4000000.00
+SME001,2025,1140,Réserve légale,M1,Capitaux propres,400000.00
+SME001,2025,1152,Réserves facultatives,M1,Capitaux propres,827450.00
+SME001,2025,1161,Report à nouveau,M1,Capitaux propres,2991300.00
+SME001,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,2429750.00
+SME001,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME001,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2000000.00
+SME001,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME001,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,3850000.00
+SME001,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,32260.42
+SME001,2025,4441,CNSS,M4,Passif circulant HT,43013.89
+SME001,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,94404.17
+SME001,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,39000.00
+SME001,2025,4455,État - TVA facturée,M4,Passif circulant HT,808333.33
+SME001,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME001,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME001,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME001,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME002,2023,1111,Capital social,M1,Capitaux propres,4500000.00
+SME002,2023,1140,Réserve légale,M1,Capitaux propres,450000.00
+SME002,2023,1152,Réserves facultatives,M1,Capitaux propres,851500.00
+SME002,2023,1161,Report à nouveau,M1,Capitaux propres,458500.00
+SME002,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,1540000.00
+SME002,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME002,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,5800000.00
+SME002,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME002,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,4800000.00
+SME002,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,35625.00
+SME002,2023,4441,CNSS,M4,Passif circulant HT,47500.00
+SME002,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,104250.00
+SME002,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,92000.00
+SME002,2023,4455,État - TVA facturée,M4,Passif circulant HT,1083333.33
+SME002,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME002,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME002,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME002,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME002,2024,1111,Capital social,M1,Capitaux propres,4500000.00
+SME002,2024,1140,Réserve légale,M1,Capitaux propres,450000.00
+SME002,2024,1152,Réserves facultatives,M1,Capitaux propres,851500.00
+SME002,2024,1161,Report à nouveau,M1,Capitaux propres,1498500.00
+SME002,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,1820750.00
+SME002,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME002,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,6200000.00
+SME002,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME002,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,5900000.00
+SME002,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,43046.88
+SME002,2024,4441,CNSS,M4,Passif circulant HT,57395.83
+SME002,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,125968.75
+SME002,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,69250.00
+SME002,2024,4455,État - TVA facturée,M4,Passif circulant HT,1566666.67
+SME002,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME002,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME002,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,376276.56
+SME002,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,877978.64
+SME002,2025,1111,Capital social,M1,Capitaux propres,4500000.00
+SME002,2025,1140,Réserve légale,M1,Capitaux propres,450000.00
+SME002,2025,1152,Réserves facultatives,M1,Capitaux propres,851500.00
+SME002,2025,1161,Report à nouveau,M1,Capitaux propres,2919250.00
+SME002,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,1966250.00
+SME002,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME002,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,6700000.00
+SME002,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME002,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,7100000.00
+SME002,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,50468.75
+SME002,2025,4441,CNSS,M4,Passif circulant HT,67291.67
+SME002,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,147687.50
+SME002,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,4500.00
+SME002,2025,4455,État - TVA facturée,M4,Passif circulant HT,2266666.67
+SME002,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME002,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME002,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,1243115.62
+SME002,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,2900603.12
+SME003,2023,1111,Capital social,M1,Capitaux propres,2500000.00
+SME003,2023,1140,Réserve légale,M1,Capitaux propres,250000.00
+SME003,2023,1152,Réserves facultatives,M1,Capitaux propres,472875.00
+SME003,2023,1161,Report à nouveau,M1,Capitaux propres,254625.00
+SME003,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,622500.00
+SME003,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME003,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2800000.00
+SME003,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME003,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,2600000.00
+SME003,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,19687.50
+SME003,2023,4441,CNSS,M4,Passif circulant HT,26250.00
+SME003,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,52875.00
+SME003,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,25500.00
+SME003,2023,4455,État - TVA facturée,M4,Passif circulant HT,450000.00
+SME003,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME003,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME003,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME003,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME003,2024,1111,Capital social,M1,Capitaux propres,2500000.00
+SME003,2024,1140,Réserve légale,M1,Capitaux propres,250000.00
+SME003,2024,1152,Réserves facultatives,M1,Capitaux propres,472875.00
+SME003,2024,1161,Report à nouveau,M1,Capitaux propres,727125.00
+SME003,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,255000.00
+SME003,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME003,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2400000.00
+SME003,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME003,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,2500000.00
+SME003,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,18812.50
+SME003,2024,4441,CNSS,M4,Passif circulant HT,25083.33
+SME003,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,50525.00
+SME003,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,0.00
+SME003,2024,4455,État - TVA facturée,M4,Passif circulant HT,433333.33
+SME003,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME003,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME003,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,364563.75
+SME003,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,850648.76
+SME003,2025,1111,Capital social,M1,Capitaux propres,2500000.00
+SME003,2025,1140,Réserve légale,M1,Capitaux propres,250000.00
+SME003,2025,1152,Réserves facultatives,M1,Capitaux propres,472875.00
+SME003,2025,1161,Report à nouveau,M1,Capitaux propres,982125.00
+SME003,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,58750.00
+SME003,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME003,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2000000.00
+SME003,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME003,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,2400000.00
+SME003,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,18046.88
+SME003,2025,4441,CNSS,M4,Passif circulant HT,24062.50
+SME003,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,48468.75
+SME003,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,0.00
+SME003,2025,4455,État - TVA facturée,M4,Passif circulant HT,425000.00
+SME003,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME003,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME003,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,582126.56
+SME003,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,1358295.31
+SME004,2023,1111,Capital social,M1,Capitaux propres,2000000.00
+SME004,2023,1140,Réserve légale,M1,Capitaux propres,200000.00
+SME004,2023,1152,Réserves facultatives,M1,Capitaux propres,321750.00
+SME004,2023,1161,Report à nouveau,M1,Capitaux propres,173250.00
+SME004,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,-495000.00
+SME004,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME004,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2400000.00
+SME004,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME004,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,2600000.00
+SME004,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,16041.67
+SME004,2023,4441,CNSS,M4,Passif circulant HT,21388.89
+SME004,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,41416.67
+SME004,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,35000.00
+SME004,2023,4455,État - TVA facturée,M4,Passif circulant HT,400000.00
+SME004,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME004,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME004,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME004,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,555486.10
+SME004,2024,1111,Capital social,M1,Capitaux propres,2500000.00
+SME004,2024,1140,Réserve légale,M1,Capitaux propres,200000.00
+SME004,2024,1152,Réserves facultatives,M1,Capitaux propres,321750.00
+SME004,2024,1161,Report à nouveau,M1,Capitaux propres,-321750.00
+SME004,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,261000.00
+SME004,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME004,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2050000.00
+SME004,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME004,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,2500000.00
+SME004,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,17875.00
+SME004,2024,4441,CNSS,M4,Passif circulant HT,23833.33
+SME004,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,46150.00
+SME004,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,4000.00
+SME004,2024,4455,État - TVA facturée,M4,Passif circulant HT,391666.67
+SME004,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME004,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME004,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME004,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME004,2025,1111,Capital social,M1,Capitaux propres,2500000.00
+SME004,2025,1140,Réserve légale,M1,Capitaux propres,213050.00
+SME004,2025,1152,Réserves facultatives,M1,Capitaux propres,321750.00
+SME004,2025,1161,Report à nouveau,M1,Capitaux propres,-73800.00
+SME004,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,959500.00
+SME004,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME004,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,1700000.00
+SME004,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME004,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,2600000.00
+SME004,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,20395.83
+SME004,2025,4441,CNSS,M4,Passif circulant HT,27194.44
+SME004,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,52658.33
+SME004,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,151500.00
+SME004,2025,4455,État - TVA facturée,M4,Passif circulant HT,408333.33
+SME004,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME004,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME004,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME004,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME005,2023,1111,Capital social,M1,Capitaux propres,9000000.00
+SME005,2023,1140,Réserve légale,M1,Capitaux propres,900000.00
+SME005,2023,1152,Réserves facultatives,M1,Capitaux propres,1209975.00
+SME005,2023,1161,Report à nouveau,M1,Capitaux propres,651525.00
+SME005,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,3238500.00
+SME005,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME005,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,15500000.00
+SME005,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME005,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,6800000.00
+SME005,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,93333.33
+SME005,2023,4441,CNSS,M4,Passif circulant HT,93333.33
+SME005,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,185500.00
+SME005,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,192300.00
+SME005,2023,4455,État - TVA facturée,M4,Passif circulant HT,1366666.67
+SME005,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME005,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME005,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME005,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME005,2024,1111,Capital social,M1,Capitaux propres,9000000.00
+SME005,2024,1140,Réserve légale,M1,Capitaux propres,900000.00
+SME005,2024,1152,Réserves facultatives,M1,Capitaux propres,1209975.00
+SME005,2024,1161,Report à nouveau,M1,Capitaux propres,2690025.00
+SME005,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,3702500.00
+SME005,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME005,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,14700000.00
+SME005,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME005,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,7200000.00
+SME005,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,101111.11
+SME005,2024,4441,CNSS,M4,Passif circulant HT,101111.11
+SME005,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,200958.33
+SME005,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,86000.00
+SME005,2024,4455,État - TVA facturée,M4,Passif circulant HT,1450000.00
+SME005,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME005,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME005,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME005,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME005,2025,1111,Capital social,M1,Capitaux propres,9000000.00
+SME005,2025,1140,Réserve légale,M1,Capitaux propres,900000.00
+SME005,2025,1152,Réserves facultatives,M1,Capitaux propres,1209975.00
+SME005,2025,1161,Report à nouveau,M1,Capitaux propres,4892525.00
+SME005,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,4340000.00
+SME005,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME005,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,12700000.00
+SME005,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME005,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,7600000.00
+SME005,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,108888.89
+SME005,2025,4441,CNSS,M4,Passif circulant HT,108888.89
+SME005,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,216416.67
+SME005,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,112500.00
+SME005,2025,4455,État - TVA facturée,M4,Passif circulant HT,1533333.33
+SME005,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME005,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME005,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME005,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME006,2023,1111,Capital social,M1,Capitaux propres,5500000.00
+SME006,2023,1140,Réserve légale,M1,Capitaux propres,550000.00
+SME006,2023,1152,Réserves facultatives,M1,Capitaux propres,614900.00
+SME006,2023,1161,Report à nouveau,M1,Capitaux propres,331100.00
+SME006,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,1804000.00
+SME006,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME006,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,10500000.00
+SME006,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME006,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,4800000.00
+SME006,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,62500.00
+SME006,2023,4441,CNSS,M4,Passif circulant HT,62500.00
+SME006,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,131250.00
+SME006,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,99200.00
+SME006,2023,4455,État - TVA facturée,M4,Passif circulant HT,966666.67
+SME006,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME006,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME006,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME006,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME006,2024,1111,Capital social,M1,Capitaux propres,5500000.00
+SME006,2024,1140,Réserve légale,M1,Capitaux propres,550000.00
+SME006,2024,1152,Réserves facultatives,M1,Capitaux propres,614900.00
+SME006,2024,1161,Report à nouveau,M1,Capitaux propres,1835100.00
+SME006,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,1200000.00
+SME006,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME006,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,18800000.00
+SME006,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME006,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,5400000.00
+SME006,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,68750.00
+SME006,2024,4441,CNSS,M4,Passif circulant HT,68750.00
+SME006,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,144375.00
+SME006,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,0.00
+SME006,2024,4455,État - TVA facturée,M4,Passif circulant HT,1083333.33
+SME006,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME006,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME006,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME006,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,342791.67
+SME006,2025,1111,Capital social,M1,Capitaux propres,5500000.00
+SME006,2025,1140,Réserve légale,M1,Capitaux propres,550000.00
+SME006,2025,1152,Réserves facultatives,M1,Capitaux propres,614900.00
+SME006,2025,1161,Report à nouveau,M1,Capitaux propres,3035100.00
+SME006,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,2063500.00
+SME006,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME006,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,16600000.00
+SME006,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME006,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,6000000.00
+SME006,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,80208.33
+SME006,2025,4441,CNSS,M4,Passif circulant HT,80208.33
+SME006,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,168437.50
+SME006,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,236500.00
+SME006,2025,4455,État - TVA facturée,M4,Passif circulant HT,1266666.67
+SME006,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME006,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME006,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME006,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME007,2023,1111,Capital social,M1,Capitaux propres,5000000.00
+SME007,2023,1140,Réserve légale,M1,Capitaux propres,500000.00
+SME007,2023,1152,Réserves facultatives,M1,Capitaux propres,700375.00
+SME007,2023,1161,Report à nouveau,M1,Capitaux propres,377125.00
+SME007,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,622500.00
+SME007,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME007,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,6500000.00
+SME007,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME007,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,3400000.00
+SME007,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,64166.67
+SME007,2023,4441,CNSS,M4,Passif circulant HT,64166.67
+SME007,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,101750.00
+SME007,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,25500.00
+SME007,2023,4455,État - TVA facturée,M4,Passif circulant HT,733333.33
+SME007,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME007,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME007,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME007,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,945750.00
+SME007,2024,1111,Capital social,M1,Capitaux propres,5000000.00
+SME007,2024,1140,Réserve légale,M1,Capitaux propres,500000.00
+SME007,2024,1152,Réserves facultatives,M1,Capitaux propres,700375.00
+SME007,2024,1161,Report à nouveau,M1,Capitaux propres,999625.00
+SME007,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,244000.00
+SME007,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME007,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,5800000.00
+SME007,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME007,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,3400000.00
+SME007,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,65333.33
+SME007,2024,4441,CNSS,M4,Passif circulant HT,65333.33
+SME007,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,103600.00
+SME007,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,0.00
+SME007,2024,4455,État - TVA facturée,M4,Passif circulant HT,750000.00
+SME007,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME007,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME007,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,353850.00
+SME007,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,825650.01
+SME007,2025,1111,Capital social,M1,Capitaux propres,5000000.00
+SME007,2025,1140,Réserve légale,M1,Capitaux propres,500000.00
+SME007,2025,1152,Réserves facultatives,M1,Capitaux propres,700375.00
+SME007,2025,1161,Report à nouveau,M1,Capitaux propres,1243625.00
+SME007,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,43000.00
+SME007,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME007,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,5100000.00
+SME007,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME007,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,3350000.00
+SME007,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,66500.00
+SME007,2025,4441,CNSS,M4,Passif circulant HT,66500.00
+SME007,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,105450.00
+SME007,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,1000.00
+SME007,2025,4455,État - TVA facturée,M4,Passif circulant HT,775000.00
+SME007,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,0.00
+SME007,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME007,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,413425.00
+SME007,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,964658.33
+SME008,2023,1111,Capital social,M1,Capitaux propres,1500000.00
+SME008,2023,1140,Réserve légale,M1,Capitaux propres,150000.00
+SME008,2023,1152,Réserves facultatives,M1,Capitaux propres,409906.25
+SME008,2023,1161,Report à nouveau,M1,Capitaux propres,220718.75
+SME008,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,1719375.00
+SME008,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME008,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,400000.00
+SME008,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME008,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,500000.00
+SME008,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,37187.50
+SME008,2023,4441,CNSS,M4,Passif circulant HT,49583.33
+SME008,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,46750.00
+SME008,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,106125.00
+SME008,2023,4455,État - TVA facturée,M4,Passif circulant HT,300000.00
+SME008,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,255000.00
+SME008,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME008,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME008,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME008,2024,1111,Capital social,M1,Capitaux propres,1500000.00
+SME008,2024,1140,Réserve légale,M1,Capitaux propres,150000.00
+SME008,2024,1152,Réserves facultatives,M1,Capitaux propres,409906.25
+SME008,2024,1161,Report à nouveau,M1,Capitaux propres,1140093.75
+SME008,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,2156000.00
+SME008,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME008,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,250000.00
+SME008,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME008,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,550000.00
+SME008,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,44625.00
+SME008,2024,4441,CNSS,M4,Passif circulant HT,59500.00
+SME008,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,56100.00
+SME008,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,113375.00
+SME008,2024,4455,État - TVA facturée,M4,Passif circulant HT,350000.00
+SME008,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,306000.00
+SME008,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME008,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME008,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME008,2025,1111,Capital social,M1,Capitaux propres,1500000.00
+SME008,2025,1140,Réserve légale,M1,Capitaux propres,150000.00
+SME008,2025,1152,Réserves facultatives,M1,Capitaux propres,409906.25
+SME008,2025,1161,Report à nouveau,M1,Capitaux propres,2296093.75
+SME008,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,2777375.00
+SME008,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME008,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,100000.00
+SME008,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME008,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,650000.00
+SME008,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,54250.00
+SME008,2025,4441,CNSS,M4,Passif circulant HT,72333.33
+SME008,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,68200.00
+SME008,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,128625.00
+SME008,2025,4455,État - TVA facturée,M4,Passif circulant HT,416666.67
+SME008,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,372000.00
+SME008,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME008,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME008,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME009,2023,1111,Capital social,M1,Capitaux propres,3000000.00
+SME009,2023,1140,Réserve légale,M1,Capitaux propres,300000.00
+SME009,2023,1152,Réserves facultatives,M1,Capitaux propres,420550.00
+SME009,2023,1161,Report à nouveau,M1,Capitaux propres,226450.00
+SME009,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,1253000.00
+SME009,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME009,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2900000.00
+SME009,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME009,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,1400000.00
+SME009,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,75000.00
+SME009,2023,4441,CNSS,M4,Passif circulant HT,100000.00
+SME009,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,86250.00
+SME009,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,69400.00
+SME009,2023,4455,État - TVA facturée,M4,Passif circulant HT,866666.67
+SME009,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,450000.00
+SME009,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME009,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME009,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME009,2024,1111,Capital social,M1,Capitaux propres,3000000.00
+SME009,2024,1140,Réserve légale,M1,Capitaux propres,300000.00
+SME009,2024,1152,Réserves facultatives,M1,Capitaux propres,420550.00
+SME009,2024,1161,Report à nouveau,M1,Capitaux propres,1079450.00
+SME009,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,1522750.00
+SME009,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME009,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2900000.00
+SME009,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME009,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,1600000.00
+SME009,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,87500.00
+SME009,2024,4441,CNSS,M4,Passif circulant HT,116666.67
+SME009,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,100625.00
+SME009,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,80250.00
+SME009,2024,4455,État - TVA facturée,M4,Passif circulant HT,1300000.00
+SME009,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,525000.00
+SME009,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME009,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME009,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,283875.00
+SME009,2025,1111,Capital social,M1,Capitaux propres,3000000.00
+SME009,2025,1140,Réserve légale,M1,Capitaux propres,300000.00
+SME009,2025,1152,Réserves facultatives,M1,Capitaux propres,420550.00
+SME009,2025,1161,Report à nouveau,M1,Capitaux propres,2202200.00
+SME009,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,1811750.00
+SME009,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME009,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,2400000.00
+SME009,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME009,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,1800000.00
+SME009,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,99000.00
+SME009,2025,4441,CNSS,M4,Passif circulant HT,132000.00
+SME009,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,113850.00
+SME009,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,61000.00
+SME009,2025,4455,État - TVA facturée,M4,Passif circulant HT,1633333.33
+SME009,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,594000.00
+SME009,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME009,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME009,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,741516.67
+SME010,2023,1111,Capital social,M1,Capitaux propres,1000000.00
+SME010,2023,1140,Réserve légale,M1,Capitaux propres,28750.00
+SME010,2023,1152,Réserves facultatives,M1,Capitaux propres,0.00
+SME010,2023,1161,Report à nouveau,M1,Capitaux propres,28750.00
+SME010,2023,1191,Résultat net de l'exercice,M1,Capitaux propres,542500.00
+SME010,2023,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME010,2023,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,600000.00
+SME010,2023,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME010,2023,4411,Fournisseurs (TTC),M4,Passif circulant HT,500000.00
+SME010,2023,4432,Rémunérations dues au personnel,M4,Passif circulant HT,26354.17
+SME010,2023,4441,CNSS,M4,Passif circulant HT,35138.89
+SME010,2023,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,38041.67
+SME010,2023,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,21500.00
+SME010,2023,4455,État - TVA facturée,M4,Passif circulant HT,166666.67
+SME010,2023,4491,Produits constatés d'avance,M4,Passif circulant HT,165000.00
+SME010,2023,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME010,2023,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME010,2023,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME010,2024,1111,Capital social,M1,Capitaux propres,1000000.00
+SME010,2024,1140,Réserve légale,M1,Capitaux propres,55875.00
+SME010,2024,1152,Réserves facultatives,M1,Capitaux propres,0.00
+SME010,2024,1161,Report à nouveau,M1,Capitaux propres,544125.00
+SME010,2024,1191,Résultat net de l'exercice,M1,Capitaux propres,-271000.00
+SME010,2024,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME010,2024,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,450000.00
+SME010,2024,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME010,2024,4411,Fournisseurs (TTC),M4,Passif circulant HT,450000.00
+SME010,2024,4432,Rémunérations dues au personnel,M4,Passif circulant HT,21083.33
+SME010,2024,4441,CNSS,M4,Passif circulant HT,28111.11
+SME010,2024,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,30433.33
+SME010,2024,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,0.00
+SME010,2024,4455,État - TVA facturée,M4,Passif circulant HT,150000.00
+SME010,2024,4491,Produits constatés d'avance,M4,Passif circulant HT,132000.00
+SME010,2024,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME010,2024,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME010,2024,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00
+SME010,2025,1111,Capital social,M1,Capitaux propres,1000000.00
+SME010,2025,1140,Réserve légale,M1,Capitaux propres,55875.00
+SME010,2025,1152,Réserves facultatives,M1,Capitaux propres,0.00
+SME010,2025,1161,Report à nouveau,M1,Capitaux propres,273125.00
+SME010,2025,1191,Résultat net de l'exercice,M1,Capitaux propres,899500.00
+SME010,2025,1311,Subventions d'investissement reçues,M1,CP assimilés,0.00
+SME010,2025,1481,Emprunts auprès des établ. de crédit,M1,Dettes de financement,300000.00
+SME010,2025,1511,Provisions pour litiges,M1,Prov. durables,0.00
+SME010,2025,4411,Fournisseurs (TTC),M4,Passif circulant HT,550000.00
+SME010,2025,4432,Rémunérations dues au personnel,M4,Passif circulant HT,30666.67
+SME010,2025,4441,CNSS,M4,Passif circulant HT,40888.89
+SME010,2025,4452,"État - Impôts, taxes et assimilés",M4,Passif circulant HT,44266.67
+SME010,2025,4453,État - Impôts sur les résultats (IS),M4,Passif circulant HT,139500.00
+SME010,2025,4455,État - TVA facturée,M4,Passif circulant HT,200000.00
+SME010,2025,4491,Produits constatés d'avance,M4,Passif circulant HT,192000.00
+SME010,2025,4501,Autres provisions risques & charges (CT),M4,Passif circulant HT,0.00
+SME010,2025,5520,Crédits d'escompte / trésorerie,M5,Trésorerie-Passif,0.00
+SME010,2025,5541,Banques (soldes créditeurs / découverts),M5,Trésorerie-Passif,0.00

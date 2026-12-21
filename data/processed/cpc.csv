@@ -1,0 +1,1321 @@
+entreprise_id,exercice,code_compte,libelle_compte,section_cpc,nature_flux_esg,nature_caf,sens_tfr,montant_ht
+SME001,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,19600000.00
+SME001,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME001,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME001,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME001,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,420000.00
+SME001,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,147200.00
+SME001,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,404800.00
+SME001,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,147200.00
+SME001,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,128800.00
+SME001,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,165600.00
+SME001,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,460000.00
+SME001,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,184000.00
+SME001,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,110400.00
+SME001,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,92000.00
+SME001,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,280000.00
+SME001,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2216666.67
+SME001,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,443333.33
+SME001,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME001,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,18000.00
+SME001,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,27000.00
+SME001,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,555000.00
+SME001,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME001,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME001,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,200000.00
+SME001,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME001,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME001,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME001,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME001,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME001,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,573000.00
+SME001,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME001,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,28000000.00
+SME001,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME001,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME001,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME001,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME001,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME001,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME001,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME001,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME001,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME001,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME001,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME001,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME001,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,21340000.00
+SME001,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-200000.00
+SME001,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME001,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME001,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,453000.00
+SME001,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,150880.00
+SME001,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,414920.00
+SME001,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,150880.00
+SME001,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,132020.00
+SME001,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,169740.00
+SME001,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,471500.00
+SME001,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,188600.00
+SME001,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,113160.00
+SME001,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,94300.00
+SME001,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,302000.00
+SME001,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2390833.33
+SME001,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,478166.67
+SME001,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME001,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,19500.00
+SME001,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,32500.00
+SME001,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,598000.00
+SME001,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME001,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME001,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,150000.00
+SME001,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME001,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME001,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME001,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME001,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME001,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,631250.00
+SME001,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME001,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,30200000.00
+SME001,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME001,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME001,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME001,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME001,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME001,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME001,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME001,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME001,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME001,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME001,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME001,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME001,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,23020000.00
+SME001,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-200000.00
+SME001,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME001,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME001,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,489000.00
+SME001,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,157440.00
+SME001,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,432960.00
+SME001,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,157440.00
+SME001,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,137760.00
+SME001,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,177120.00
+SME001,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,492000.00
+SME001,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,196800.00
+SME001,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,118080.00
+SME001,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,98400.00
+SME001,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,326000.00
+SME001,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2580833.33
+SME001,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,516166.67
+SME001,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME001,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,21000.00
+SME001,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,29375.00
+SME001,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,649625.00
+SME001,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME001,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME001,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,100000.00
+SME001,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME001,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME001,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME001,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME001,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME001,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,670250.00
+SME001,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME001,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,32600000.00
+SME001,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME001,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME001,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME001,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME001,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME001,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME001,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME001,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME001,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME001,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME001,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME001,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME002,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,26280000.00
+SME002,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME002,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME002,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME002,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,540000.00
+SME002,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,184000.00
+SME002,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,506000.00
+SME002,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,184000.00
+SME002,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,161000.00
+SME002,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,207000.00
+SME002,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,575000.00
+SME002,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,230000.00
+SME002,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,138000.00
+SME002,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,115000.00
+SME002,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,360000.00
+SME002,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2850000.00
+SME002,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,570000.00
+SME002,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME002,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,21000.00
+SME002,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,33480.00
+SME002,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,645520.00
+SME002,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME002,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME002,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,400000.00
+SME002,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME002,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME002,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME002,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME002,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME002,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,460000.00
+SME002,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME002,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,36000000.00
+SME002,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME002,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME002,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME002,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME002,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME002,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME002,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME002,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME002,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME002,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME002,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME002,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME002,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,33555000.00
+SME002,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-1800000.00
+SME002,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME002,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME002,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,652500.00
+SME002,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,234000.00
+SME002,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,643500.00
+SME002,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,234000.00
+SME002,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,204750.00
+SME002,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,263250.00
+SME002,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,731250.00
+SME002,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,292500.00
+SME002,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,175500.00
+SME002,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,146250.00
+SME002,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,435000.00
+SME002,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,3443750.00
+SME002,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,688750.00
+SME002,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME002,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,24000.00
+SME002,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,40000.00
+SME002,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,736000.00
+SME002,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME002,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME002,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,450000.00
+SME002,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME002,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME002,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME002,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME002,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME002,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,529250.00
+SME002,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME002,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,43500000.00
+SME002,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME002,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME002,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME002,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME002,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME002,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME002,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME002,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME002,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME002,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME002,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME002,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME002,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,39130000.00
+SME002,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-1900000.00
+SME002,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME002,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME002,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,765000.00
+SME002,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,292000.00
+SME002,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,803000.00
+SME002,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,292000.00
+SME002,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,255500.00
+SME002,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,328500.00
+SME002,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,912500.00
+SME002,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,365000.00
+SME002,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,219000.00
+SME002,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,182500.00
+SME002,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,510000.00
+SME002,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,4037500.00
+SME002,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,807500.00
+SME002,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME002,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,27000.00
+SME002,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,36500.00
+SME002,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,836500.00
+SME002,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME002,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME002,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,600000.00
+SME002,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME002,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME002,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME002,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME002,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME002,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,533750.00
+SME002,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME002,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,51000000.00
+SME002,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME002,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME002,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME002,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME002,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME002,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME002,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME002,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME002,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME002,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME002,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME002,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME003,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,13500000.00
+SME003,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME003,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME003,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME003,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,270000.00
+SME003,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,60800.00
+SME003,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,167200.00
+SME003,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,60800.00
+SME003,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,53200.00
+SME003,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,68400.00
+SME003,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,190000.00
+SME003,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,76000.00
+SME003,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,45600.00
+SME003,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,38000.00
+SME003,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,180000.00
+SME003,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1575000.00
+SME003,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,315000.00
+SME003,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME003,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,12000.00
+SME003,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,17280.00
+SME003,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,370720.00
+SME003,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME003,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME003,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,250000.00
+SME003,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME003,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME003,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME003,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME003,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME003,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,127500.00
+SME003,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME003,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,18000000.00
+SME003,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME003,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME003,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME003,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME003,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME003,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME003,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME003,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME003,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME003,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME003,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME003,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME003,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,13700000.00
+SME003,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-800000.00
+SME003,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME003,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME003,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,258000.00
+SME003,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,89120.00
+SME003,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,245080.00
+SME003,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,89120.00
+SME003,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,77980.00
+SME003,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,100260.00
+SME003,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,278500.00
+SME003,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,111400.00
+SME003,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,66840.00
+SME003,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,55700.00
+SME003,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,172000.00
+SME003,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1505000.00
+SME003,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,301000.00
+SME003,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME003,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,12000.00
+SME003,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,20000.00
+SME003,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,368000.00
+SME003,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME003,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME003,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,250000.00
+SME003,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME003,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME003,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME003,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME003,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME003,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,45000.00
+SME003,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME003,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,17200000.00
+SME003,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME003,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME003,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME003,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME003,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME003,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME003,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME003,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME003,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME003,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME003,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME003,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME003,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,12975000.00
+SME003,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-600000.00
+SME003,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME003,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME003,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,247500.00
+SME003,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,100000.00
+SME003,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,275000.00
+SME003,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,100000.00
+SME003,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,87500.00
+SME003,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,112500.00
+SME003,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,312500.00
+SME003,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,125000.00
+SME003,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,75000.00
+SME003,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,62500.00
+SME003,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,165000.00
+SME003,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1443750.00
+SME003,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,288750.00
+SME003,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME003,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,11400.00
+SME003,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,19000.00
+SME003,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,349600.00
+SME003,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME003,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME003,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,250000.00
+SME003,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME003,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME003,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME003,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME003,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME003,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME003,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,41250.00
+SME003,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,16500000.00
+SME003,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME003,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME003,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME003,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME003,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME003,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME003,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME003,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME003,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME003,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME003,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME003,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME004,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,10080000.00
+SME004,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME004,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME004,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME004,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,210000.00
+SME004,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,150400.00
+SME004,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,413600.00
+SME004,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,150400.00
+SME004,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,131600.00
+SME004,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,169200.00
+SME004,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,470000.00
+SME004,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,188000.00
+SME004,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,112800.00
+SME004,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,94000.00
+SME004,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,140000.00
+SME004,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1283333.33
+SME004,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,256666.67
+SME004,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME004,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,10500.00
+SME004,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,15120.00
+SME004,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,324380.00
+SME004,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME004,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME004,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,260000.00
+SME004,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME004,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME004,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME004,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME004,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME004,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME004,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,35000.00
+SME004,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,14000000.00
+SME004,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME004,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME004,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME004,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME004,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME004,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME004,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME004,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME004,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME004,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME004,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME004,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME004,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,11132000.00
+SME004,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,100000.00
+SME004,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME004,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME004,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,234000.00
+SME004,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,112960.00
+SME004,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,310640.00
+SME004,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,112960.00
+SME004,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,98840.00
+SME004,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,127080.00
+SME004,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,353000.00
+SME004,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,141200.00
+SME004,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,84720.00
+SME004,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,70600.00
+SME004,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,156000.00
+SME004,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1430000.00
+SME004,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,286000.00
+SME004,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME004,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,10500.00
+SME004,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,17500.00
+SME004,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,322000.00
+SME004,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME004,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME004,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,200000.00
+SME004,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME004,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME004,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME004,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME004,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME004,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME004,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,39000.00
+SME004,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,15600000.00
+SME004,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME004,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME004,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME004,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME004,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME004,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME004,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME004,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME004,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME004,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME004,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME004,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME004,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,12866000.00
+SME004,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,-50000.00
+SME004,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME004,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME004,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,267000.00
+SME004,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,73680.00
+SME004,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,202620.00
+SME004,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,73680.00
+SME004,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,64470.00
+SME004,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,82890.00
+SME004,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,230250.00
+SME004,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,92100.00
+SME004,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,55260.00
+SME004,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,46050.00
+SME004,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,178000.00
+SME004,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1631666.67
+SME004,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,326333.33
+SME004,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME004,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,10800.00
+SME004,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,16625.00
+SME004,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,332575.00
+SME004,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME004,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME004,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,150000.00
+SME004,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME004,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME004,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME004,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME004,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME004,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,190500.00
+SME004,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME004,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,17800000.00
+SME004,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME004,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME004,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME004,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME004,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME004,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME004,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME004,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME004,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME004,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME004,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME004,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME005,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME005,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME005,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,20160000.00
+SME005,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME005,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1890000.00
+SME005,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,720000.00
+SME005,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,576000.00
+SME005,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,960000.00
+SME005,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,432000.00
+SME005,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,384000.00
+SME005,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,864000.00
+SME005,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,288000.00
+SME005,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,288000.00
+SME005,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,288000.00
+SME005,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,630000.00
+SME005,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,5600000.00
+SME005,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,1120000.00
+SME005,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME005,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,55000.00
+SME005,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,79200.00
+SME005,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,2665800.00
+SME005,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME005,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME005,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,800000.00
+SME005,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME005,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME005,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME005,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME005,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME005,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,961500.00
+SME005,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME005,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME005,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,42000000.00
+SME005,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME005,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME005,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME005,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME005,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME005,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME005,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME005,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME005,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME005,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME005,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME005,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME005,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME005,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,22140000.00
+SME005,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,-300000.00
+SME005,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,2047500.00
+SME005,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,802500.00
+SME005,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,642000.00
+SME005,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,1070000.00
+SME005,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,481500.00
+SME005,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,428000.00
+SME005,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,963000.00
+SME005,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,321000.00
+SME005,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,321000.00
+SME005,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,321000.00
+SME005,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,682500.00
+SME005,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,6066666.67
+SME005,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,1213333.33
+SME005,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME005,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,88000.00
+SME005,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,110000.00
+SME005,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,2802000.00
+SME005,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME005,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME005,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,750000.00
+SME005,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME005,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME005,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME005,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME005,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME005,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,1047500.00
+SME005,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME005,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME005,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,45500000.00
+SME005,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME005,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,200000.00
+SME005,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME005,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME005,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME005,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME005,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME005,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME005,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME005,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME005,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME005,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME005,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME005,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,23700000.00
+SME005,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,-180000.00
+SME005,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,2205000.00
+SME005,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,828000.00
+SME005,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,662400.00
+SME005,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,1104000.00
+SME005,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,496800.00
+SME005,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,441600.00
+SME005,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,993600.00
+SME005,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,331200.00
+SME005,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,331200.00
+SME005,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,331200.00
+SME005,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,735000.00
+SME005,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,6533333.33
+SME005,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,1306666.67
+SME005,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME005,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,52800.00
+SME005,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,82500.00
+SME005,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,2964700.00
+SME005,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME005,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME005,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,700000.00
+SME005,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME005,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME005,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME005,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME005,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME005,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,1160000.00
+SME005,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME005,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME005,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,49000000.00
+SME005,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME005,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,120000.00
+SME005,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME005,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME005,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME005,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME005,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME005,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME005,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME005,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME005,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME006,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME006,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME006,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,15600000.00
+SME006,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME006,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1350000.00
+SME006,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,525000.00
+SME006,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,420000.00
+SME006,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,700000.00
+SME006,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,315000.00
+SME006,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,280000.00
+SME006,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,630000.00
+SME006,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,210000.00
+SME006,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,210000.00
+SME006,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,210000.00
+SME006,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,450000.00
+SME006,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,3750000.00
+SME006,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,750000.00
+SME006,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME006,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,35000.00
+SME006,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,50400.00
+SME006,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,1714600.00
+SME006,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME006,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME006,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,500000.00
+SME006,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME006,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME006,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME006,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME006,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME006,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,496000.00
+SME006,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME006,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME006,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,30000000.00
+SME006,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME006,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME006,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME006,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME006,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME006,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME006,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME006,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME006,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME006,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME006,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME006,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME006,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME006,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,17640000.00
+SME006,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,-480000.00
+SME006,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1485000.00
+SME006,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,604500.00
+SME006,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,483600.00
+SME006,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,806000.00
+SME006,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,362700.00
+SME006,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,322400.00
+SME006,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,725400.00
+SME006,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,241800.00
+SME006,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,241800.00
+SME006,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,241800.00
+SME006,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,495000.00
+SME006,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,4125000.00
+SME006,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,825000.00
+SME006,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME006,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,56000.00
+SME006,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,70000.00
+SME006,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,2474000.00
+SME006,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME006,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME006,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,1100000.00
+SME006,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME006,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME006,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME006,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME006,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME006,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,300000.00
+SME006,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME006,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME006,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,33000000.00
+SME006,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME006,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,320000.00
+SME006,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME006,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME006,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME006,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME006,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME006,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME006,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME006,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME006,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME006,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME006,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME006,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,20500000.00
+SME006,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,-480000.00
+SME006,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1732500.00
+SME006,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,602250.00
+SME006,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,481800.00
+SME006,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,803000.00
+SME006,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,361350.00
+SME006,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,321200.00
+SME006,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,722700.00
+SME006,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,240900.00
+SME006,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,240900.00
+SME006,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,240900.00
+SME006,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,577500.00
+SME006,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,4812500.00
+SME006,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,962500.00
+SME006,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME006,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,33600.00
+SME006,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,52500.00
+SME006,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,2813900.00
+SME006,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME006,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME006,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,1200000.00
+SME006,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME006,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME006,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME006,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME006,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME006,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,536500.00
+SME006,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME006,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME006,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,38500000.00
+SME006,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME006,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,320000.00
+SME006,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME006,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME006,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME006,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME006,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME006,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME006,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME006,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME006,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME007,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME007,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME007,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,10780000.00
+SME007,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME007,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1430000.00
+SME007,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,381000.00
+SME007,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,304800.00
+SME007,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,508000.00
+SME007,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,228600.00
+SME007,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,203200.00
+SME007,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,457200.00
+SME007,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,152400.00
+SME007,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,152400.00
+SME007,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,152400.00
+SME007,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,330000.00
+SME007,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,3850000.00
+SME007,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,770000.00
+SME007,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME007,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,25000.00
+SME007,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,36000.00
+SME007,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,1139000.00
+SME007,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME007,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME007,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,350000.00
+SME007,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME007,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME007,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME007,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME007,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME007,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,127500.00
+SME007,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME007,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME007,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,22000000.00
+SME007,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME007,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME007,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME007,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME007,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME007,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME007,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME007,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME007,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME007,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME007,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME007,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME007,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME007,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,11096000.00
+SME007,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,-120000.00
+SME007,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1456000.00
+SME007,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,473700.00
+SME007,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,378960.00
+SME007,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,631600.00
+SME007,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,284220.00
+SME007,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,252640.00
+SME007,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,568440.00
+SME007,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,189480.00
+SME007,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,189480.00
+SME007,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,189480.00
+SME007,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,336000.00
+SME007,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,3920000.00
+SME007,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,784000.00
+SME007,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME007,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,36000.00
+SME007,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,50000.00
+SME007,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,1114000.00
+SME007,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME007,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME007,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,350000.00
+SME007,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME007,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME007,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME007,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME007,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME007,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME007,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,56000.00
+SME007,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME007,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,22400000.00
+SME007,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME007,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,80000.00
+SME007,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME007,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME007,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME007,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME007,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME007,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME007,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME007,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME007,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME007,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME007,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME007,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,11232000.00
+SME007,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,-60000.00
+SME007,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,1482000.00
+SME007,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,525900.00
+SME007,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,420720.00
+SME007,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,701200.00
+SME007,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,315540.00
+SME007,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,280480.00
+SME007,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,631080.00
+SME007,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,210360.00
+SME007,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,210360.00
+SME007,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,210360.00
+SME007,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,342000.00
+SME007,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,3990000.00
+SME007,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,798000.00
+SME007,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME007,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,25600.00
+SME007,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,37500.00
+SME007,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,1086900.00
+SME007,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME007,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME007,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,300000.00
+SME007,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME007,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME007,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME007,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME007,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME007,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME007,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,57000.00
+SME007,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME007,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,22800000.00
+SME007,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME007,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,40000.00
+SME007,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME007,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME007,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME007,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME007,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME007,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME007,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME007,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME007,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME008,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME008,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME008,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME008,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME008,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,127500.00
+SME008,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,543750.00
+SME008,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,478500.00
+SME008,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,108750.00
+SME008,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,108750.00
+SME008,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,326250.00
+SME008,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,108750.00
+SME008,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,217500.00
+SME008,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,174000.00
+SME008,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,108750.00
+SME008,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,127500.00
+SME008,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2975000.00
+SME008,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,595000.00
+SME008,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME008,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,9000.00
+SME008,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,15000.00
+SME008,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,276000.00
+SME008,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME008,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME008,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,22000.00
+SME008,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME008,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME008,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME008,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME008,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME008,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,530625.00
+SME008,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME008,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME008,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME008,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,8500000.00
+SME008,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME008,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME008,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME008,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME008,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME008,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME008,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,72000.00
+SME008,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME008,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME008,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME008,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME008,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME008,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME008,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME008,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,153000.00
+SME008,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,647500.00
+SME008,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,569800.00
+SME008,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,129500.00
+SME008,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,129500.00
+SME008,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,388500.00
+SME008,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,129500.00
+SME008,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,259000.00
+SME008,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,207200.00
+SME008,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,129500.00
+SME008,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,153000.00
+SME008,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,3570000.00
+SME008,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,714000.00
+SME008,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME008,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,9600.00
+SME008,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,16000.00
+SME008,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,294400.00
+SME008,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME008,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME008,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,13750.00
+SME008,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME008,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME008,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME008,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME008,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME008,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,644000.00
+SME008,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME008,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME008,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME008,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,10200000.00
+SME008,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME008,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME008,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME008,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME008,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME008,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME008,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,113750.00
+SME008,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME008,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME008,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME008,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME008,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME008,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME008,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME008,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,186000.00
+SME008,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,765000.00
+SME008,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,673200.00
+SME008,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,153000.00
+SME008,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,153000.00
+SME008,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,459000.00
+SME008,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,153000.00
+SME008,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,306000.00
+SME008,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,244800.00
+SME008,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,153000.00
+SME008,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,186000.00
+SME008,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,4340000.00
+SME008,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,868000.00
+SME008,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME008,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,10560.00
+SME008,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,18000.00
+SME008,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,331440.00
+SME008,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME008,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME008,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,5500.00
+SME008,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME008,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME008,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME008,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME008,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME008,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,772625.00
+SME008,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME008,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME008,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME008,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,12400000.00
+SME008,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME008,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME008,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME008,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME008,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME008,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME008,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,155500.00
+SME008,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME008,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME008,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME009,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME009,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME009,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME009,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME009,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,300000.00
+SME009,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,1168750.00
+SME009,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,1028500.00
+SME009,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,233750.00
+SME009,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,233750.00
+SME009,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,701250.00
+SME009,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,233750.00
+SME009,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,467500.00
+SME009,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,374000.00
+SME009,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,233750.00
+SME009,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,225000.00
+SME009,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,6000000.00
+SME009,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,1200000.00
+SME009,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME009,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,24000.00
+SME009,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,40000.00
+SME009,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,736000.00
+SME009,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME009,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME009,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,200000.00
+SME009,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME009,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME009,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME009,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME009,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME009,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,347000.00
+SME009,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME009,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME009,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME009,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,15000000.00
+SME009,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME009,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME009,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME009,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME009,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME009,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME009,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME009,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME009,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME009,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME009,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME009,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME009,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME009,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME009,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,350000.00
+SME009,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,1346875.00
+SME009,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,1185250.00
+SME009,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,269375.00
+SME009,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,269375.00
+SME009,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,808125.00
+SME009,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,269375.00
+SME009,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,538750.00
+SME009,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,431000.00
+SME009,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,269375.00
+SME009,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,262500.00
+SME009,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,7000000.00
+SME009,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,1400000.00
+SME009,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME009,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,27000.00
+SME009,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,45000.00
+SME009,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,828000.00
+SME009,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME009,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME009,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,250000.00
+SME009,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME009,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME009,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME009,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME009,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME009,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,427250.00
+SME009,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME009,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME009,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME009,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,17500000.00
+SME009,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME009,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME009,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME009,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME009,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME009,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME009,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME009,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME009,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME009,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME009,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME009,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME009,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME009,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME009,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,396000.00
+SME009,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,1513250.00
+SME009,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,1331660.00
+SME009,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,302650.00
+SME009,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,302650.00
+SME009,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,907950.00
+SME009,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,302650.00
+SME009,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,605300.00
+SME009,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,484240.00
+SME009,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,302650.00
+SME009,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,297000.00
+SME009,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,7920000.00
+SME009,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,1584000.00
+SME009,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME009,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,28500.00
+SME009,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,47500.00
+SME009,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,874000.00
+SME009,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME009,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME009,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,300000.00
+SME009,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME009,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME009,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME009,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME009,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME009,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,488250.00
+SME009,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME009,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME009,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME009,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,19800000.00
+SME009,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME009,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME009,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME009,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME009,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME009,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME009,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME009,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME009,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME009,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME010,2023,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME010,2023,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME010,2023,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME010,2023,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME010,2023,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,137500.00
+SME010,2023,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,443125.00
+SME010,2023,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,389950.00
+SME010,2023,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,88625.00
+SME010,2023,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,88625.00
+SME010,2023,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,265875.00
+SME010,2023,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,88625.00
+SME010,2023,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,177250.00
+SME010,2023,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,141800.00
+SME010,2023,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,88625.00
+SME010,2023,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,110000.00
+SME010,2023,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2108333.33
+SME010,2023,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,421666.67
+SME010,2023,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME010,2023,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,7500.00
+SME010,2023,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,12500.00
+SME010,2023,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,230000.00
+SME010,2023,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME010,2023,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME010,2023,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,50000.00
+SME010,2023,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME010,2023,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME010,2023,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME010,2023,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME010,2023,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME010,2023,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,107500.00
+SME010,2023,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME010,2023,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME010,2023,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME010,2023,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,5500000.00
+SME010,2023,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME010,2023,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME010,2023,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME010,2023,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME010,2023,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME010,2023,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME010,2023,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME010,2023,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME010,2023,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME010,2023,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME010,2024,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME010,2024,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME010,2024,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME010,2024,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME010,2024,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,110000.00
+SME010,2024,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,532000.00
+SME010,2024,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,468160.00
+SME010,2024,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,106400.00
+SME010,2024,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,106400.00
+SME010,2024,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,319200.00
+SME010,2024,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,106400.00
+SME010,2024,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,212800.00
+SME010,2024,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,170240.00
+SME010,2024,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,106400.00
+SME010,2024,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,88000.00
+SME010,2024,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,1686666.67
+SME010,2024,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,337333.33
+SME010,2024,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME010,2024,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,7500.00
+SME010,2024,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,12500.00
+SME010,2024,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,230000.00
+SME010,2024,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME010,2024,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME010,2024,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,60000.00
+SME010,2024,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME010,2024,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME010,2024,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME010,2024,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME010,2024,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME010,2024,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME010,2024,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,11000.00
+SME010,2024,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME010,2024,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME010,2024,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,4400000.00
+SME010,2024,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME010,2024,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME010,2024,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME010,2024,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME010,2024,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME010,2024,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME010,2024,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME010,2024,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME010,2024,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME010,2024,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
+SME010,2025,6111,Achats de marchandises,Exploitation - Charges,Achats_March,Cash,-1,0.00
+SME010,2025,6114,Variation de stocks de marchandises,Exploitation - Charges,Achats_March,Stock,-1,0.00
+SME010,2025,6121,Achats de matières premières,Exploitation - Charges,Consommation,Cash,-1,0.00
+SME010,2025,61241,Variation de stocks de matières premières,Exploitation - Charges,Consommation,Stock,-1,0.00
+SME010,2025,6125,"Achats non stockés (eau, électricité, carburant)",Exploitation - Charges,Consommation,Cash,-1,160000.00
+SME010,2025,6126,"Achats de travaux, études et prestations",Exploitation - Charges,Consommation,Cash,-1,452000.00
+SME010,2025,6131,Locations et charges locatives,Exploitation - Charges,Consommation,Cash,-1,397760.00
+SME010,2025,6133,Entretien et réparations,Exploitation - Charges,Consommation,Cash,-1,90400.00
+SME010,2025,6134,Primes d'assurances,Exploitation - Charges,Consommation,Cash,-1,90400.00
+SME010,2025,6136,Rémunérations d'intermédiaires et honoraires,Exploitation - Charges,Consommation,Cash,-1,271200.00
+SME010,2025,6142,Transports,Exploitation - Charges,Consommation,Cash,-1,90400.00
+SME010,2025,6144,"Publicité, publications et relations publiques",Exploitation - Charges,Consommation,Cash,-1,180800.00
+SME010,2025,6145,Frais postaux et de télécommunications,Exploitation - Charges,Consommation,Cash,-1,144640.00
+SME010,2025,6147,Services bancaires,Exploitation - Charges,Consommation,Cash,-1,90400.00
+SME010,2025,6161,"Impôts et taxes directs (TP, TSC)",Exploitation - Charges,Impots_Taxes,Cash,-1,128000.00
+SME010,2025,6171,Rémunérations du personnel,Exploitation - Charges,Personnel,Cash,-1,2453333.33
+SME010,2025,6174,"Charges sociales (CNSS, AMO)",Exploitation - Charges,Personnel,Cash,-1,490666.67
+SME010,2025,6182,Pertes sur créances irrécouvrables,Exploitation - Charges,Autres_Expl,Cash,-1,0.00
+SME010,2025,6191,Dot. aux amort. des immo. en non-valeurs,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,7800.00
+SME010,2025,6192,Dot. aux amort. des immo. incorporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,13000.00
+SME010,2025,6193,Dot. aux amort. des immo. corporelles,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,239200.00
+SME010,2025,61955,Dot. aux prov. pour risques & charges durables,Exploitation - Charges,Dot_Repr_Expl,Durable (+),-1,0.00
+SME010,2025,6196,Dot. aux prov. dépréciation actif circulant,Exploitation - Charges,Dot_Repr_Expl,Circulant,-1,0.00
+SME010,2025,6311,Intérêts des emprunts et dettes,Financier - Charges,Financier,Cash,-1,50000.00
+SME010,2025,6331,Pertes de change,Financier - Charges,Financier,Cash,-1,0.00
+SME010,2025,6394,Dotations aux provisions sur TVP,Financier - Charges,Financier,Circulant,-1,0.00
+SME010,2025,6513,VNA des immobilisations corporelles cédées,Non courant - Charges,Non_Courant,VNA (+),-1,0.00
+SME010,2025,6583,Pénalités et amendes fiscales ou pénales,Non courant - Charges,Non_Courant,Cash,-1,0.00
+SME010,2025,65955,Dot. non courantes aux prov. durables,Non courant - Charges,Non_Courant,Durable (+),-1,0.00
+SME010,2025,6701,Impôts sur les bénéfices (IS),Impôts sur les résultats,Impot_IS,Cash,-1,150500.00
+SME010,2025,6705,Imposition minimale annuelle (Cotisation min.),Impôts sur les résultats,Impot_IS,Cash,-1,0.00
+SME010,2025,7111,Ventes de marchandises au Maroc,Exploitation - Produits,Ventes_March,Cash,1,0.00
+SME010,2025,7121,Ventes de biens produits au Maroc,Exploitation - Produits,Production,Cash,1,0.00
+SME010,2025,7124,Ventes de services produits au Maroc,Exploitation - Produits,Production,Cash,1,6400000.00
+SME010,2025,7132,Variation des stocks de biens produits,Exploitation - Produits,Production,Stock,1,0.00
+SME010,2025,7161,Subventions d'exploitation,Exploitation - Produits,Subv_Expl,Cash,1,0.00
+SME010,2025,7188,Autres produits d'exploitation,Exploitation - Produits,Autres_Expl,Cash,1,0.00
+SME010,2025,71955,Reprises d'expl. sur prov. durables,Exploitation - Produits,Dot_Repr_Expl,Durable (-),1,0.00
+SME010,2025,7196,Reprises d'expl. sur prov. actif circulant,Exploitation - Produits,Dot_Repr_Expl,Circulant,1,0.00
+SME010,2025,7331,Gains de change,Financier - Produits,Financier,Cash,1,0.00
+SME010,2025,7381,Intérêts et produits assimilés,Financier - Produits,Financier,Cash,1,0.00
+SME010,2025,7513,Produits des cessions d'immo. corporelles,Non courant - Produits,Non_Courant,Cession (-),1,0.00
+SME010,2025,7577,Reprises sur subventions d'investissement,Non courant - Produits,Non_Courant,Subv. (-),1,0.00
+SME010,2025,7588,Autres produits non courants,Non courant - Produits,Non_Courant,Cash,1,0.00
